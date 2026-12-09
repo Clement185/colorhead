@@ -22,11 +22,11 @@
   <script src="js/personnages.js" defer></script>
 </head>
 <body>
-  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <a href="#contenu">Aller au contenu</a>
 
-  <header class="entete">
+  <header>
     <a href="index.html"><img src="assets/img/logo.svg" alt="ColorHead, retour à l'accueil" width="1086" height="716"></a>
-    <button class="entete__menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <button type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
     <nav id="navigation" aria-label="Navigation principale">
       <ul>
         <li><a href="index.html#concept">Le concept</a></li>
@@ -34,24 +34,23 @@
         <li><a href="index.html#boutique">Boutique</a></li>
       </ul>
     </nav>
-    <a class="bouton bouton--clair" href="index.html#jouer">Jouer</a>
+    <a class="bouton" href="index.html#jouer">Jouer</a>
   </header>
 
   <main id="contenu">
-    <div class="page-titre">
-      <a class="retour" href="index.html">← Retour à l'accueil</a>
+    <header>
+      <a href="index.html">← Retour à l'accueil</a>
       <h1>Sélection des personnages</h1>
-    </div>
+    </header>
 
-    <section aria-labelledby="titre-selection">
-      <h2 id="titre-selection" class="visuellement-cache">Choisis un personnage</h2>
-      <div class="selection" data-selection>
+    <section aria-label="Choisis un personnage">
+      <div data-selection>
         <div>
-          <ul class="choix" aria-label="Personnages" data-choix></ul>
-          <figure class="scene" data-scene data-etat="repos">
-            <img src="assets/img/mauveine.png" alt="Mauvéine, une goutte de colorant mauve au regard en coin." width="410" height="548">
+          <ul aria-label="Personnages" data-choix></ul>
+          <figure data-scene data-etat="repos">
+            <img src="assets/img/persos/mauveine-pinceau.webp" alt="Mauvéine, pinceau de coloration à la main." width="530" height="553">
           </figure>
-          <ul class="etats" aria-label="Animation">
+          <ul aria-label="Animation">
             <li><button type="button" data-etat="repos" aria-pressed="true">Repos</button></li>
             <li><button type="button" data-etat="marche" aria-pressed="false">Marche</button></li>
             <li><button type="button" data-etat="saut" aria-pressed="false">Saut</button></li>
@@ -59,9 +58,11 @@
             <li><button type="button" data-etat="degat" aria-pressed="false">Dégât</button></li>
           </ul>
         </div>
-        <div class="fiche" aria-live="polite">
-          <p class="surtitre" data-role>Héroïne</p>
-          <h3 data-nom>Mauvéine</h3>
+        <div aria-live="polite">
+          <hgroup>
+            <p data-role>Héroïne</p>
+            <h3 data-nom>Mauvéine</h3>
+          </hgroup>
           <p data-description data-longue>Née en 1856 d'une expérience ratée de William Perkin, elle a fait porter du mauve à tout Londres avant de finir au fond d'une étagère. Rebelle et fière, elle compte bien le rappeler à tout le salon.</p>
           <dl data-caracteristiques>
             <dt>Arme</dt><dd>Pinceau et gouttes</dd>
@@ -75,17 +76,17 @@
 
     <section aria-labelledby="titre-objets">
       <h2 id="titre-objets">Les objets ralliés aux couleurs</h2>
-      <p class="intro">Les outils du salon ont choisi leur camp : celui des couleurs classiques.</p>
-      <ul class="galerie galerie--quatre">
-        <li class="carte"><p class="a-venir">Illustration</p><h3>Sèche-cheveux</h3></li>
-        <li class="carte"><p class="a-venir">Illustration</p><h3>Ciseaux</h3></li>
-        <li class="carte"><p class="a-venir">Illustration</p><h3>Peigne</h3></li>
-        <li class="carte"><p class="a-venir">Illustration</p><h3>Bombe de laque</h3></li>
+      <p>Les outils du salon ont choisi leur camp : celui des couleurs classiques.</p>
+      <ul>
+        <li><figure>Illustration</figure><h3>Sèche-cheveux</h3></li>
+        <li><figure>Illustration</figure><h3>Ciseaux</h3></li>
+        <li><figure>Illustration</figure><h3>Peigne</h3></li>
+        <li><figure>Illustration</figure><h3>Bombe de laque</h3></li>
       </ul>
     </section>
   </main>
 
-  <footer class="pied">
+  <footer>
     <div>
       <img src="assets/img/logo-clair.svg" alt="ColorHead" width="1086" height="716">
       <p>Un jeu du studio Tempest, HEH 2026</p>
