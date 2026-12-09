@@ -16,7 +16,8 @@ document.addEventListener("keydown", (evenement) => {
 });
 
 // Pigmentation : le fond passe du gris au lilas au fil du scroll,
-// et le tube se remplit en même temps (12 % en haut, 100 % en bas).
+// et le tube se remplit en même temps (0 % en haut, 100 % en bas).
+// Le tube n'apparaît qu'au premier scroll.
 const teintes = [
   [238, 238, 240], // gris 100
   [233, 229, 242], // gris 150
@@ -40,9 +41,9 @@ function pigmenter() {
   document.body.style.setProperty("--fond", `rgb(${melanger(progression)})`);
 
   if (tube) {
-    const pigment = 0.12 + 0.88 * progression;
-    tube.style.setProperty("--pigment", pigment.toFixed(3));
-    valeurTube.textContent = `${Math.round(pigment * 100)} %`;
+    tube.toggleAttribute("data-visible", scrollY > 0);
+    tube.style.setProperty("--pigment", progression.toFixed(3));
+    valeurTube.textContent = `${Math.round(progression * 100)} %`;
   }
 }
 
