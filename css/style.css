@@ -5,7 +5,6 @@
   --violet-500: #9867f7;
   --violet-300: #bb9fff;
   --violet-150: #d9ccfb;
-  --gris-150: #e9e5f2;
   --gris-100: #eeeef0;
   --encre: #141123;
   --blanc: #fff;
@@ -167,8 +166,7 @@ body > header nav a {
   text-decoration: none;
 }
 
-body > header nav a:hover,
-body > header nav [aria-current="page"] {
+body > header nav a:hover {
   text-decoration: underline 3px;
   text-underline-offset: 6px;
 }
