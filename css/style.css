@@ -399,6 +399,10 @@ main > section,
   color: var(--encre);
 }
 
+.fiche .choix {
+  margin-bottom: 1.5rem;
+}
+
 .fiche dl {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -630,6 +634,14 @@ main > .fin {
   width: 2.75rem;
   translate: 0 -50%;
   text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s, visibility 0.4s;
+}
+
+.tube[data-visible] {
+  opacity: 1;
+  visibility: visible;
 }
 
 .tube__verre {
@@ -655,8 +667,7 @@ main > .fin {
 .tube__liquide {
   position: absolute;
   inset: auto 4px 4px;
-  height: calc(var(--pigment, 0.12) * (100% - 1.25rem));
-  min-height: 1.4rem;
+  height: calc(var(--pigment, 0) * (100% - 1.25rem));
   border-radius: 999px;
   background: var(--violet-500);
 }
