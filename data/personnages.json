@@ -13,12 +13,11 @@
         "Objectif": "Teindre Manuel D.",
         "Capacité": "Double saut"
       },
-      "image": "assets/img/mauveine.png",
-      "alt": "Mauvéine, une goutte de colorant mauve au regard en coin.",
-      "animations": {
-        "repos": "",
-        "marche": "",
-        "attaque": ""
+      "image": "assets/img/persos/mauveine-pinceau.webp",
+      "alt": "Mauvéine, pinceau de coloration à la main.",
+      "poses": {
+        "repos": "assets/img/persos/mauveine-pinceau.webp",
+        "attaque": "assets/img/persos/mauveine-attaque.webp"
       }
     },
     {
@@ -26,20 +25,19 @@
       "nom": "Les couleurs rivales",
       "etiquette": "Rivales",
       "role": "Ennemies",
-      "resume": "Les teintes classiques, jalouses de la nouvelle venue. Elles coulent, elles grimacent et elles gardent le salon.",
+      "resume": "Jaune, bleue, verte ou rouge : les teintes classiques, jalouses de la nouvelle venue. Elles coulent, elles grimacent et elles gardent le salon.",
       "description": "Les couleurs d'avant la chimie se sont alliées aux objets du salon pour barrer la route à Mauvéine. Chacune a sa façon de couler sur le chemin.",
       "fiche": {
-        "Arme": "Coulures",
+        "Arme": "Ciseaux du salon",
         "Point faible": "Le pinceau de Mauvéine",
         "Objectif": "Garder le salon",
         "Capacité": "À définir"
       },
-      "image": "",
-      "alt": "",
-      "animations": {
-        "repos": "",
-        "marche": "",
-        "attaque": ""
+      "image": "assets/img/persos/rivale-verte.webp",
+      "alt": "Une couleur rivale verte qui coule, sourcils froncés.",
+      "poses": {
+        "repos": "assets/img/persos/rivale-verte.webp",
+        "attaque": "assets/img/persos/rivale-verte-ciseaux.webp"
       }
     },
     {
@@ -57,11 +55,7 @@
       },
       "image": "",
       "alt": "",
-      "animations": {
-        "repos": "",
-        "marche": "",
-        "attaque": ""
-      }
+      "poses": {}
     }
   ]
 }

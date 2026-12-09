@@ -1,5 +1,6 @@
 // Sélection de personnage : les données viennent de data/personnages.json.
-// Les animations Lottie s'ajouteront dans "animations" quand elles seront exportées.
+// "poses" associe un état (repos, attaque…) à une image ; sans pose dédiée,
+// l'image de base est animée en CSS. Les Lottie pourront prendre la même place.
 
 const selection = document.querySelector("[data-selection]");
 
@@ -13,18 +14,17 @@ if (selection) {
     fiche: selection.querySelector("[data-caracteristiques]"),
   };
   const versionLongue = champs.description?.hasAttribute("data-longue");
+  let personnageActuel = null;
 
   function afficherVisuel(personnage) {
-    if (personnage.image) {
+    const source = personnage.poses[scene.dataset.etat] || personnage.image;
+    if (source) {
       const image = document.createElement("img");
-      image.src = personnage.image;
+      image.src = source;
       image.alt = personnage.alt;
       scene.replaceChildren(image);
     } else {
-      const attente = document.createElement("p");
-      attente.className = "a-venir";
-      attente.textContent = `Animation de ${personnage.nom} à venir`;
-      scene.replaceChildren(attente);
+      scene.replaceChildren(`Animation de ${personnage.nom} à venir`);
     }
   }
 
@@ -41,6 +41,7 @@ if (selection) {
   }
 
   function choisir(personnage, bouton) {
+    personnageActuel = personnage;
     champs.nom.textContent = personnage.nom;
     champs.role.textContent = personnage.role;
     champs.description.textContent = versionLongue ? personnage.description : personnage.resume;
@@ -75,6 +76,7 @@ if (selection) {
     if (bouton === scene) continue;
     bouton.addEventListener("click", () => {
       scene.dataset.etat = bouton.dataset.etat;
+      if (personnageActuel) afficherVisuel(personnageActuel);
       for (const autre of selection.querySelectorAll("button[data-etat]")) {
         autre.setAttribute("aria-pressed", String(autre === bouton));
       }

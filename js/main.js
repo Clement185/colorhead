@@ -1,6 +1,6 @@
 // Menu mobile
-const entete = document.querySelector(".entete");
-const boutonMenu = document.querySelector(".entete__menu");
+const entete = document.querySelector("body > header");
+const boutonMenu = document.querySelector("body > header button");
 
 boutonMenu.addEventListener("click", () => {
   const ouvert = boutonMenu.getAttribute("aria-expanded") === "true";
@@ -30,7 +30,7 @@ const encre = [20, 17, 35];
 const blanc = [255, 255, 255];
 const violetTitre = [88, 39, 154];
 const tube = document.querySelector(".tube");
-const valeurTube = document.querySelector(".tube__valeur");
+const valeurTube = document.querySelector(".tube > span");
 
 function melanger(progression) {
   const position = progression * (teintes.length - 1);
