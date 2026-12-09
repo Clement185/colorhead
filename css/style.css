@@ -462,52 +462,6 @@ mark {
   border-bottom: 0;
 }
 
-/* Animations de remplacement (en attendant les Lottie) */
-
-[data-scene][data-etat="repos"] img {
-  animation: repos 2.4s ease-in-out infinite;
-}
-
-[data-scene][data-etat="marche"] img {
-  animation: marche 0.6s ease-in-out infinite;
-}
-
-[data-scene][data-etat="attaque"] img {
-  animation: attaque 0.9s ease-in-out infinite;
-}
-
-@keyframes repos {
-  50% { transform: translateY(-8px) scaleY(1.03); }
-}
-
-@keyframes marche {
-  25% { transform: translateY(-10px) rotate(-3deg); }
-  75% { transform: translateY(-10px) rotate(3deg); }
-}
-
-[data-scene][data-etat="saut"] img {
-  animation: saut 1s ease-out infinite;
-}
-
-[data-scene][data-etat="degat"] img {
-  animation: degat 0.5s ease-in-out infinite;
-}
-
-@keyframes saut {
-  0%, 100% { transform: scaleY(0.9); }
-  40% { transform: translateY(-40px) scaleY(1.08); }
-}
-
-@keyframes degat {
-  25% { transform: translateX(-8px); opacity: 0.6; }
-  75% { transform: translateX(8px); }
-}
-
-@keyframes attaque {
-  40% { transform: rotate(-8deg) scaleX(0.95); }
-  60% { transform: rotate(10deg) translateX(10px); }
-}
-
 /* Accueil : jouer */
 
 #jouer > header {
