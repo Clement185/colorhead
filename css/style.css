@@ -100,23 +100,15 @@ kbd {
   text-align: center;
 }
 
-/* Texte réservé aux lecteurs d'écran */
-
-.visuellement-cache {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
 /* Les blocs blancs gardent toujours le texte sombre,
    quelle que soit la couleur du fond derrière eux. */
 
-.carte,
-.commandes,
-.fiche dl {
+section > ol > li,
+section > ul > li,
+#boutique li,
+#jouer aside,
+#jouer > div,
+[data-selection] dl {
   --texte: var(--encre);
   --titre: var(--violet-900);
   color: var(--texte);
@@ -124,7 +116,7 @@ kbd {
 
 /* Lien d'évitement */
 
-.evitement {
+body > a:first-child {
   position: absolute;
   top: -100%;
   left: 1rem;
@@ -134,13 +126,13 @@ kbd {
   font-weight: 700;
 }
 
-.evitement:focus {
+body > a:first-child:focus {
   top: 1rem;
 }
 
 /* En-tête : violet en permanence */
 
-.entete {
+body > header {
   position: fixed;
   inset: 0 0 auto;
   z-index: 50;
@@ -153,15 +145,15 @@ kbd {
   border-bottom: 3px solid var(--contour);
 }
 
-.entete img {
+body > header img {
   width: 5.5rem;
 }
 
-.entete nav {
+body > header nav {
   margin-inline: auto;
 }
 
-.entete ul {
+body > header ul {
   display: flex;
   gap: 2rem;
   margin: 0;
@@ -169,19 +161,19 @@ kbd {
   list-style: none;
 }
 
-.entete nav a {
+body > header nav a {
   color: var(--blanc);
   font: 700 1.1875rem var(--police-titre);
   text-decoration: none;
 }
 
-.entete nav a:hover,
-.entete nav [aria-current="page"] {
+body > header nav a:hover,
+body > header nav [aria-current="page"] {
   text-decoration: underline 3px;
   text-underline-offset: 6px;
 }
 
-.entete__menu {
+body > header button {
   display: none;
 }
 
@@ -222,12 +214,13 @@ kbd {
   box-shadow: var(--ombre-petite);
 }
 
-.bouton--clair {
+body > header .bouton,
+.fin .bouton {
   background: var(--blanc);
   color: var(--violet-900);
 }
 
-.actions {
+p:has(> .bouton) {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
@@ -236,13 +229,13 @@ kbd {
 /* Mise en page des sections */
 
 main > section,
-.page-titre {
+main > header {
   max-width: calc(var(--largeur) + 2 * var(--marge));
   margin-inline: auto;
   padding: clamp(4rem, 9vw, 7.5rem) var(--marge);
 }
 
-.surtitre {
+hgroup > p:first-child {
   margin-bottom: 0.75rem;
   font-weight: 700;
   font-size: 0.875rem;
@@ -250,11 +243,14 @@ main > section,
   text-transform: uppercase;
 }
 
-.intro {
+:is(h1, h2) + p {
   max-width: 46rem;
 }
 
-.carte {
+section > ol > li,
+section > ul > li,
+#boutique li,
+#jouer aside {
   padding: 1.5rem;
   border: 2.5px solid var(--contour);
   border-radius: var(--rayon);
@@ -262,7 +258,7 @@ main > section,
   box-shadow: var(--ombre);
 }
 
-.badge {
+mark {
   display: inline-block;
   padding: 0.25rem 0.75rem;
   border: 1.5px solid var(--contour);
@@ -277,7 +273,7 @@ main > section,
 
 /* Emplacement d'un média encore en production */
 
-.a-venir {
+:where(figure:not([data-scene], :has(img)), #boutique li > span, #equipe li > span) {
   display: grid;
   place-items: center;
   min-height: 12rem;
@@ -309,12 +305,12 @@ main > section,
   text-transform: uppercase;
 }
 
-.hero .accroche {
+.hero h1 + p {
   font: 600 1.375rem var(--police-titre);
   color: var(--titre);
 }
 
-.hero p:not([class]) {
+.hero hgroup + p {
   max-width: 32rem;
 }
 
@@ -329,7 +325,7 @@ main > section,
 
 /* Accueil : concept */
 
-.etapes {
+#concept ol {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
@@ -338,21 +334,21 @@ main > section,
   list-style: none;
 }
 
-.etapes p {
+#concept li p {
   margin: 0;
   font-size: 1rem;
 }
 
 /* Sélection de personnage */
 
-.selection {
+[data-selection] {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 2.5rem;
   margin-top: 2rem;
 }
 
-.scene {
+[data-scene] {
   display: grid;
   place-items: center;
   min-height: 24rem;
@@ -363,13 +359,12 @@ main > section,
   box-shadow: var(--ombre);
 }
 
-.scene img {
+[data-scene] img {
   width: auto;
   max-height: 18rem;
 }
 
-.etats,
-.choix {
+[data-selection] ul {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
@@ -378,7 +373,7 @@ main > section,
   list-style: none;
 }
 
-.etats button {
+[data-selection] ul:not([data-choix]) button {
   padding: 0.4rem 1rem;
   border: 2px solid var(--violet-900);
   border-radius: 999px;
@@ -388,12 +383,12 @@ main > section,
   cursor: pointer;
 }
 
-.etats [aria-pressed="true"] {
+[data-selection] ul:not([data-choix]) [aria-pressed="true"] {
   background: var(--violet-900);
   color: var(--blanc);
 }
 
-.choix button {
+[data-choix] button {
   width: 6.5rem;
   min-height: 5.5rem;
   padding: 0.5rem;
@@ -405,18 +400,18 @@ main > section,
   cursor: pointer;
 }
 
-.choix [aria-pressed="true"] {
+[data-choix] [aria-pressed="true"] {
   border-width: 3px;
   background: var(--violet-300);
   box-shadow: var(--ombre-petite);
   color: var(--encre);
 }
 
-.fiche .choix {
+[data-selection] [data-choix] {
   margin-bottom: 1.5rem;
 }
 
-.fiche dl {
+[data-selection] dl {
   display: grid;
   grid-template-columns: auto 1fr;
   margin: 1.5rem 0;
@@ -427,35 +422,35 @@ main > section,
   box-shadow: var(--ombre);
 }
 
-.fiche dt,
-.fiche dd {
+[data-selection] dt,
+[data-selection] dd {
   margin: 0;
   padding: 0.6rem 0;
   border-bottom: 1px solid var(--violet-300);
   font-size: 1rem;
 }
 
-.fiche dd {
+[data-selection] dd {
   font-weight: 700;
   text-align: right;
 }
 
-.fiche dt:last-of-type,
-.fiche dd:last-of-type {
+[data-selection] dt:last-of-type,
+[data-selection] dd:last-of-type {
   border-bottom: 0;
 }
 
 /* Animations de remplacement (en attendant les Lottie) */
 
-.scene[data-etat="repos"] img {
+[data-scene][data-etat="repos"] img {
   animation: repos 2.4s ease-in-out infinite;
 }
 
-.scene[data-etat="marche"] img {
+[data-scene][data-etat="marche"] img {
   animation: marche 0.6s ease-in-out infinite;
 }
 
-.scene[data-etat="attaque"] img {
+[data-scene][data-etat="attaque"] img {
   animation: attaque 0.9s ease-in-out infinite;
 }
 
@@ -468,11 +463,11 @@ main > section,
   75% { transform: translateY(-10px) rotate(3deg); }
 }
 
-.scene[data-etat="saut"] img {
+[data-scene][data-etat="saut"] img {
   animation: saut 1s ease-out infinite;
 }
 
-.scene[data-etat="degat"] img {
+[data-scene][data-etat="degat"] img {
   animation: degat 0.5s ease-in-out infinite;
 }
 
@@ -493,7 +488,7 @@ main > section,
 
 /* Accueil : jouer */
 
-.jouer-entete {
+#jouer > header {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -501,7 +496,9 @@ main > section,
   gap: 0 2rem;
 }
 
-.jeu {
+#jouer iframe {
+  display: block;
+  width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border: 2.5px solid var(--contour);
@@ -510,18 +507,11 @@ main > section,
   box-shadow: var(--ombre);
 }
 
-.jeu iframe {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-.jeu-mobile {
+#jouer aside {
   display: none;
 }
 
-.commandes {
+#jouer > div {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 2rem;
@@ -534,38 +524,38 @@ main > section,
   font-size: 0.9375rem;
 }
 
-.commandes h3 {
+#jouer > div h3 {
   margin: 0;
   font-size: 1rem;
 }
 
-.commandes dl {
+#jouer > div dl {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1.5rem;
   margin: 0;
 }
 
-.commandes div {
+#jouer > div div {
   display: flex;
   gap: 0.5rem;
   align-items: center;
 }
 
-.commandes dd {
+#jouer > div dd {
   margin: 0;
 }
 
 /* Boutique (accueil et page) */
 
-.vitrine {
+#boutique > div {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 2.5rem;
   align-items: start;
 }
 
-.objets {
+#boutique ul {
   display: grid;
   gap: 1rem;
   margin: 1rem 0 1.5rem;
@@ -573,14 +563,14 @@ main > section,
   list-style: none;
 }
 
-.objets li {
+#boutique li {
   display: flex;
   gap: 1rem;
   align-items: center;
   padding: 0.75rem;
 }
 
-.objets .a-venir {
+#boutique li > span {
   flex: none;
   width: 4.5rem;
   min-height: 4.5rem;
@@ -590,7 +580,7 @@ main > section,
 
 /* Équipe */
 
-.equipe {
+#equipe ul {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   gap: 1rem;
@@ -600,16 +590,16 @@ main > section,
   text-align: center;
 }
 
-.equipe li {
+#equipe li {
   padding: 1.25rem 0.75rem;
   font-size: 0.875rem;
 }
 
-.equipe strong {
+#equipe strong {
   display: block;
 }
 
-.equipe .a-venir {
+#equipe li > span {
   width: 5.5rem;
   min-height: 5.5rem;
   margin: 0 auto 0.75rem;
@@ -625,6 +615,10 @@ main > section,
 
 main > .fin {
   text-align: center;
+}
+
+.fin p:has(> .bouton) {
+  justify-content: center;
 }
 
 .fin h2 {
@@ -653,7 +647,7 @@ main > .fin {
   visibility: visible;
 }
 
-.tube__verre {
+.tube > div {
   position: relative;
   height: 13rem;
   overflow: hidden;
@@ -663,7 +657,7 @@ main > .fin {
   background: var(--blanc);
 }
 
-.tube__verre::before {
+.tube > div::before {
   content: "";
   position: absolute;
   inset: 0 -3px auto;
@@ -673,7 +667,7 @@ main > .fin {
   background: var(--blanc);
 }
 
-.tube__liquide {
+.tube > div > span {
   position: absolute;
   inset: auto 4px 4px;
   height: calc(var(--pigment, 0) * (100% - 1.25rem));
@@ -681,7 +675,7 @@ main > .fin {
   background: var(--violet-500);
 }
 
-.tube__valeur {
+.tube > span {
   display: block;
   margin-top: 0.4rem;
   color: var(--titre);
@@ -691,15 +685,15 @@ main > .fin {
 
 /* Pages secondaires */
 
-.page-titre {
+main > header {
   padding-bottom: 0;
 }
 
-.page-titre + section {
+main > header + section {
   padding-top: 2.5rem;
 }
 
-.retour {
+main > header > a {
   display: inline-block;
   margin-bottom: 1.5rem;
   font-weight: 700;
@@ -707,11 +701,11 @@ main > .fin {
   text-decoration: none;
 }
 
-.retour:hover {
+main > header > a:hover {
   text-decoration: underline;
 }
 
-.frise {
+main > header ~ section > ol {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
   gap: 1.5rem;
@@ -721,17 +715,17 @@ main > .fin {
   counter-reset: etape;
 }
 
-.frise li {
+main > header ~ section > ol > li {
   padding: 0.75rem 0.75rem 1.25rem;
 }
 
-.frise .a-venir {
+main > header ~ section > ol figure {
   min-height: 7rem;
   margin-bottom: 1rem;
   font-size: 0.875rem;
 }
 
-.frise img {
+main > header ~ section > ol img {
   width: 100%;
   aspect-ratio: 4 / 5;
   margin-bottom: 1rem;
@@ -740,22 +734,22 @@ main > .fin {
   object-fit: cover;
 }
 
-.credits {
+main > header ~ section > ol + p {
   margin-top: 1.5rem;
   font-size: 0.8125rem;
 }
 
-.frise h3 {
+main > header ~ section > ol h3 {
   font-size: 1.0625rem;
   margin-bottom: 0.25rem;
 }
 
-.frise p {
+main > header ~ section > ol p {
   margin: 0;
   font-size: 0.9375rem;
 }
 
-.galerie {
+main > header ~ section > ul {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
@@ -764,30 +758,31 @@ main > .fin {
   list-style: none;
 }
 
-.diorama {
+section > figure,
+#boutique figure {
   position: relative;
   min-height: 28rem;
 }
 
-.galerie--quatre {
+main > header ~ section > ul:has(> li:nth-child(4)) {
   grid-template-columns: repeat(4, 1fr);
 }
 
-.galerie .a-venir {
+main > header ~ section > ul figure {
   min-height: 9rem;
 }
 
-.galerie h3 {
+main > header ~ section > ul h3 {
   margin: 1rem 0 0.25rem;
   font-size: 1.0625rem;
 }
 
-.galerie p:not(.a-venir) {
+main > header ~ section > ul p {
   margin: 0;
   font-size: 0.9375rem;
 }
 
-.repere {
+figure > span {
   position: absolute;
   display: grid;
   place-items: center;
@@ -802,21 +797,9 @@ main > .fin {
   font-size: 0.875rem;
 }
 
-main > .cta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-}
-
-.cta h2 {
-  margin: 0;
-}
-
 /* Pied de page */
 
-.pied {
+body > footer {
   display: grid;
   grid-template-columns: 1.3fr repeat(3, 1fr);
   gap: 2rem;
@@ -827,37 +810,37 @@ main > .cta {
   font-size: 0.875rem;
 }
 
-.pied img {
+body > footer img {
   width: 6rem;
   margin-bottom: 1rem;
 }
 
-.pied h2 {
+body > footer h2 {
   margin-bottom: 0.75rem;
   color: var(--blanc);
   font: 700 1rem var(--police-titre);
 }
 
-.pied ul {
+body > footer ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.pied li + li {
+body > footer li + li {
   margin-top: 0.4rem;
 }
 
-.pied a {
+body > footer a {
   color: var(--blanc);
   text-decoration: none;
 }
 
-.pied a:hover {
+body > footer a:hover {
   text-decoration: underline;
 }
 
-.pied p {
+body > footer p {
   color: var(--violet-150);
 }
 
@@ -865,8 +848,8 @@ main > .cta {
 
 @media (max-width: 1024px) {
   .hero,
-  .selection,
-  .vitrine {
+  [data-selection],
+  #boutique > div {
     grid-template-columns: 1fr;
   }
 
@@ -875,23 +858,23 @@ main > .cta {
     text-align: center;
   }
 
-  .hero p:not([class]) {
+  .hero hgroup + p {
     margin-inline: auto;
   }
 
-  .hero .actions {
+  .hero p:has(> .bouton) {
     justify-content: center;
   }
 
-  .equipe {
+  #equipe ul {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .galerie--quatre {
+  main > header ~ section > ul:has(> li:nth-child(4)) {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .pied {
+  body > footer {
     grid-template-columns: 1fr 1fr;
   }
 
@@ -900,7 +883,7 @@ main > .cta {
     width: 2.25rem;
   }
 
-  .tube__verre {
+  .tube > div {
     height: 10rem;
   }
 }
@@ -916,15 +899,15 @@ main > .cta {
     font-size: 1rem;
   }
 
-  .entete {
+  body > header {
     justify-content: space-between;
   }
 
-  .entete img {
+  body > header img {
     width: 4.25rem;
   }
 
-  .entete__menu {
+  body > header button {
     display: grid;
     place-items: center;
     width: 2.75rem;
@@ -938,12 +921,12 @@ main > .cta {
     cursor: pointer;
   }
 
-  .entete nav,
-  .entete > .bouton {
+  body > header nav,
+  body > header > .bouton {
     display: none;
   }
 
-  .entete[data-ouvert] nav {
+  body > header[data-ouvert] nav {
     position: absolute;
     top: 100%;
     inset-inline: 0;
@@ -953,34 +936,34 @@ main > .cta {
     background: var(--violet-500);
   }
 
-  .entete[data-ouvert] ul {
+  body > header[data-ouvert] ul {
     flex-direction: column;
     gap: 1.25rem;
   }
 
-  .etapes,
-  .galerie,
-  .galerie--quatre {
+  #concept ol,
+  main > header ~ section > ul,
+  main > header ~ section > ul:has(> li:nth-child(4)) {
     grid-template-columns: 1fr;
   }
 
-  .scene {
+  [data-scene] {
     min-height: 18rem;
   }
 
-  .jeu {
+  #jouer iframe {
     display: none;
   }
 
-  .jeu-mobile {
+  #jouer aside {
     display: block;
   }
 
-  .equipe {
+  #equipe ul {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .pied {
+  body > footer {
     grid-template-columns: 1fr;
   }
 
@@ -989,11 +972,11 @@ main > .cta {
     width: 1.75rem;
   }
 
-  .tube__verre {
+  .tube > div {
     height: 7.5rem;
   }
 
-  .tube__valeur {
+  .tube > span {
     font-size: 0.75rem;
   }
 }
