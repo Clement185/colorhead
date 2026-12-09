@@ -722,6 +722,20 @@ main > .fin {
   font-size: 0.875rem;
 }
 
+.frise img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  margin-bottom: 1rem;
+  border: 2px solid var(--contour);
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.credits {
+  margin-top: 1.5rem;
+  font-size: 0.8125rem;
+}
+
 .frise h3 {
   font-size: 1.0625rem;
   margin-bottom: 0.25rem;
