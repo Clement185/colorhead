@@ -20,15 +20,10 @@ if (selection) {
 
   function afficherVisuel(personnage) {
     const modele = couleurActuelle || personnage;
-    const source = personnage.poses[scene.dataset.etat] || modele.image;
-    if (source) {
-      const image = document.createElement("img");
-      image.src = source;
-      image.alt = modele.alt;
-      scene.replaceChildren(image);
-    } else {
-      scene.replaceChildren(`Animation de ${personnage.nom} à venir`);
-    }
+    const image = document.createElement("img");
+    image.src = personnage.poses[scene.dataset.etat] || modele.image;
+    image.alt = modele.alt;
+    scene.replaceChildren(image);
   }
 
   function afficherFiche(fiche) {
@@ -45,7 +40,6 @@ if (selection) {
 
   // Les Rivales existent en plusieurs couleurs : une pastille par couleur.
   function afficherCouleurs(personnage) {
-    if (!listeCouleurs) return;
     const couleurs = personnage.couleurs || [];
     couleurActuelle = couleurs.find((couleur) => couleur.image === personnage.image) || couleurs[0] || null;
     listeCouleurs.hidden = couleurs.length === 0;
@@ -104,12 +98,12 @@ if (selection) {
       // Sans les données (fichier ouvert hors serveur), la fiche statique reste affichée.
     });
 
-  for (const bouton of selection.querySelectorAll("[data-etat]")) {
-    if (bouton === scene) continue;
+  const boutonsEtat = selection.querySelectorAll("button[data-etat]");
+  for (const bouton of boutonsEtat) {
     bouton.addEventListener("click", () => {
       scene.dataset.etat = bouton.dataset.etat;
       if (personnageActuel) afficherVisuel(personnageActuel);
-      for (const autre of selection.querySelectorAll("button[data-etat]")) {
+      for (const autre of boutonsEtat) {
         autre.setAttribute("aria-pressed", String(autre === bouton));
       }
     });
