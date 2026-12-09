@@ -1,0 +1,67 @@
+{
+  "personnages": [
+    {
+      "id": "mauveine",
+      "nom": "Mauvéine",
+      "etiquette": "Mauvéine",
+      "role": "Héroïne",
+      "resume": "La première couleur de synthèse, oubliée au fond de l'étagère. Elle a un pinceau, un caractère bien trempé et une revanche à prendre.",
+      "description": "Née en 1856 d'une expérience ratée de William Perkin, elle a fait porter du mauve à tout Londres avant de finir au fond d'une étagère. Rebelle et fière, elle compte bien le rappeler à tout le salon.",
+      "fiche": {
+        "Arme": "Pinceau et gouttes",
+        "Point faible": "Chaleur, décolorant",
+        "Objectif": "Teindre Manuel D.",
+        "Capacité": "Double saut"
+      },
+      "image": "assets/img/mauveine.png",
+      "alt": "Mauvéine, une goutte de colorant mauve au regard en coin.",
+      "animations": {
+        "repos": "",
+        "marche": "",
+        "attaque": ""
+      }
+    },
+    {
+      "id": "rivales",
+      "nom": "Les couleurs rivales",
+      "etiquette": "Rivales",
+      "role": "Ennemies",
+      "resume": "Les teintes classiques, jalouses de la nouvelle venue. Elles coulent, elles grimacent et elles gardent le salon.",
+      "description": "Les couleurs d'avant la chimie se sont alliées aux objets du salon pour barrer la route à Mauvéine. Chacune a sa façon de couler sur le chemin.",
+      "fiche": {
+        "Arme": "Coulures",
+        "Point faible": "Le pinceau de Mauvéine",
+        "Objectif": "Garder le salon",
+        "Capacité": "À définir"
+      },
+      "image": "",
+      "alt": "",
+      "animations": {
+        "repos": "",
+        "marche": "",
+        "attaque": ""
+      }
+    },
+    {
+      "id": "fiole",
+      "nom": "La Fiole de Décolorant",
+      "etiquette": "Fiole",
+      "role": "Boss",
+      "resume": "Le dernier obstacle avant Manuel D. Tout ce qu'elle touche perd sa couleur.",
+      "description": "Posée au bout du salon, elle efface toutes les teintes. Seule une Mauvéine pigmentée à 70 % peut lui tenir tête.",
+      "fiche": {
+        "Arme": "Jet de décolorant",
+        "Point faible": "Mauvéine à 70 %",
+        "Objectif": "Tout décolorer",
+        "Capacité": "À définir"
+      },
+      "image": "",
+      "alt": "",
+      "animations": {
+        "repos": "",
+        "marche": "",
+        "attaque": ""
+      }
+    }
+  ]
+}
