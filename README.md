@@ -41,6 +41,38 @@ robots.txt, sitemap.xml  Prêts pour un futur référencement
 
 Les règles détaillées (consignes du cours, direction artistique, conventions de code) sont dans [AGENTS.md](AGENTS.md).
 
+## Suivi du projet
+
+Mis à jour au fil du projet. Rendu et présentation : **vendredi 11 décembre 2026**.
+
+### Fait
+
+- [x] Wireframes validés par le prof (8 décembre)
+- [x] Hébergement : dépôt GitHub relié à Netlify, branches `dev` et `main`
+- [x] Les 4 pages en desktop, tablette et mobile
+- [x] Nav fixe, dégradé au scroll, tube de pigmentation
+- [x] Sélection de personnage (Mauvéine et Rivales avec leurs poses)
+- [x] Visuel de la Fiole de décolorant (SVG dans la sélection de personnage)
+- [x] Section équipe
+- [x] Frise de l'histoire avec 4 images d'archives créditées
+- [x] Images optimisées en WebP
+- [x] Noindex, `robots.txt` et `sitemap.xml`
+- [x] README et AGENTS.md
+
+### À faire
+
+- [ ] Animations Lottie, à brancher dans `data/personnages.json`
+- [ ] Export HTML5 du jeu dans `jeu/`
+- [ ] Photos du diorama et des objets dérivés
+- [ ] Croquis et illustrations de la frise « Mauvéine passe à l'action » (dont une vraie scène du combat contre la Fiole)
+- [ ] Avatars de l'équipe
+- [ ] Image de partage 1200 × 630 px
+- [ ] Confirmer la source de l'image « Crude mauveine acetate »
+- [ ] Faire valider par les game designers les textes inventés (fiches Rivales et Fiole, objets du salon)
+- [ ] Validation W3C (HTML et CSS)
+- [ ] Mise en ligne jeudi 10 (fusion `dev` → `main`)
+- [ ] QR code vendredi 11
+
 ## Crédits
 
 - Portrait de W. H. Perkin : Elliott & Fry, Wellcome Collection, domaine public.
