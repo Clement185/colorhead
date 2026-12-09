@@ -1,0 +1,980 @@
+/* ColorHead — feuille de style du site promotionnel */
+
+:root {
+  --violet-900: #58279a;
+  --violet-500: #9867f7;
+  --violet-300: #bb9fff;
+  --violet-150: #d9ccfb;
+  --gris-150: #e9e5f2;
+  --gris-100: #eeeef0;
+  --encre: #141123;
+  --blanc: #fff;
+  --contour: #111;
+
+  --fond: var(--gris-100);
+  --ombre: 5px 5px 0 var(--contour);
+  --ombre-petite: 3px 3px 0 var(--contour);
+  --rayon: 20px;
+
+  --police-display: "Knewave", "Comic Sans MS", cursive;
+  --police-titre: "DynaPuff", "Trebuchet MS", sans-serif;
+  --police-texte: "Nunito", "Segoe UI", Arial, sans-serif;
+
+  --largeur: 1200px;
+  --marge: clamp(1.25rem, 5vw, 7.5rem);
+  --hauteur-entete: 5rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--hauteur-entete) + 1rem);
+}
+
+body {
+  margin: 0;
+  padding-top: var(--hauteur-entete);
+  background: var(--fond);
+  color: var(--encre);
+  font: 1.125rem/1.6 var(--police-texte);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5em;
+  font-family: var(--police-titre);
+  line-height: 1.15;
+  color: var(--violet-900);
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--violet-900);
+}
+
+:focus-visible {
+  outline: 3px solid var(--violet-900);
+  outline-offset: 3px;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 2em;
+  padding: 0.1em 0.5em;
+  border: 2px solid var(--contour);
+  border-radius: 8px;
+  background: var(--blanc);
+  font: 700 0.9rem var(--police-texte);
+  text-align: center;
+}
+
+/* Texte réservé aux lecteurs d'écran */
+
+.visuellement-cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Lien d'évitement */
+
+.evitement {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background: var(--blanc);
+  font-weight: 700;
+}
+
+.evitement:focus {
+  top: 1rem;
+}
+
+/* En-tête : violet en permanence */
+
+.entete {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  height: var(--hauteur-entete);
+  padding: 0 var(--marge);
+  background: var(--violet-500);
+  border-bottom: 3px solid var(--contour);
+}
+
+.entete img {
+  width: 5.5rem;
+}
+
+.entete nav {
+  margin-inline: auto;
+}
+
+.entete ul {
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entete nav a {
+  color: var(--blanc);
+  font: 700 1.1875rem var(--police-titre);
+  text-decoration: none;
+}
+
+.entete nav a:hover,
+.entete nav [aria-current="page"] {
+  text-decoration: underline 3px;
+  text-underline-offset: 6px;
+}
+
+.entete__menu {
+  display: none;
+}
+
+/* Boutons */
+
+.bouton {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--contour);
+  border-radius: 999px;
+  background: var(--violet-900);
+  box-shadow: var(--ombre-petite);
+  color: var(--blanc);
+  font: 700 1rem var(--police-titre);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.bouton:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--contour);
+}
+
+.bouton:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--contour);
+}
+
+.bouton--secondaire {
+  border-color: var(--violet-900);
+  background: var(--blanc);
+  box-shadow: none;
+  color: var(--violet-900);
+}
+
+.bouton--secondaire:hover {
+  box-shadow: var(--ombre-petite);
+}
+
+.bouton--clair {
+  background: var(--blanc);
+  color: var(--violet-900);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Mise en page des sections */
+
+main > section,
+.page-titre {
+  max-width: calc(var(--largeur) + 2 * var(--marge));
+  margin-inline: auto;
+  padding: clamp(4rem, 9vw, 7.5rem) var(--marge);
+}
+
+.surtitre {
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.intro {
+  max-width: 46rem;
+}
+
+.carte {
+  padding: 1.5rem;
+  border: 2.5px solid var(--contour);
+  border-radius: var(--rayon);
+  background: var(--blanc);
+  box-shadow: var(--ombre);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border: 1.5px solid var(--contour);
+  border-radius: 999px;
+  background: var(--violet-300);
+  color: var(--violet-900);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Emplacement d'un média encore en production */
+
+.a-venir {
+  display: grid;
+  place-items: center;
+  min-height: 12rem;
+  margin: 0;
+  padding: 1.5rem;
+  border: 2px dashed var(--violet-900);
+  border-radius: var(--rayon);
+  background: var(--violet-150);
+  color: var(--violet-900);
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Accueil : hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 3rem;
+  min-height: calc(100vh - var(--hauteur-entete));
+}
+
+.hero h1 {
+  margin-bottom: 0.25rem;
+  font-family: var(--police-display);
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.hero .accroche {
+  font: 600 1.375rem var(--police-titre);
+  color: var(--violet-900);
+}
+
+.hero p:not([class]) {
+  max-width: 32rem;
+}
+
+.hero figure {
+  margin: 0;
+}
+
+.hero figure img {
+  width: min(100%, 22rem);
+  margin-inline: auto;
+}
+
+/* Accueil : concept */
+
+.etapes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.etapes p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Sélection de personnage */
+
+.selection {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.scene {
+  display: grid;
+  place-items: center;
+  min-height: 24rem;
+  margin: 0;
+  border: 2.5px solid var(--contour);
+  border-radius: var(--rayon);
+  background: var(--violet-150);
+  box-shadow: var(--ombre);
+}
+
+.scene img {
+  width: auto;
+  max-height: 18rem;
+}
+
+.etats,
+.choix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.etats button {
+  padding: 0.4rem 1rem;
+  border: 2px solid var(--violet-900);
+  border-radius: 999px;
+  background: var(--blanc);
+  color: var(--violet-900);
+  font: 700 0.9375rem var(--police-titre);
+  cursor: pointer;
+}
+
+.etats [aria-pressed="true"] {
+  background: var(--violet-900);
+  color: var(--blanc);
+}
+
+.choix button {
+  width: 6.5rem;
+  min-height: 5.5rem;
+  padding: 0.5rem;
+  border: 2px solid var(--contour);
+  border-radius: 18px;
+  background: var(--blanc);
+  color: var(--violet-900);
+  font: 700 0.9375rem var(--police-titre);
+  cursor: pointer;
+}
+
+.choix [aria-pressed="true"] {
+  border-width: 3px;
+  background: var(--violet-300);
+  box-shadow: var(--ombre-petite);
+  color: var(--encre);
+}
+
+.fiche dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  margin: 1.5rem 0;
+  padding: 0.5rem 1.25rem;
+  border: 2.5px solid var(--contour);
+  border-radius: var(--rayon);
+  background: var(--blanc);
+  box-shadow: var(--ombre);
+}
+
+.fiche dt,
+.fiche dd {
+  margin: 0;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--violet-300);
+  font-size: 1rem;
+}
+
+.fiche dd {
+  font-weight: 700;
+  text-align: right;
+}
+
+.fiche dt:last-of-type,
+.fiche dd:last-of-type {
+  border-bottom: 0;
+}
+
+/* Animations de remplacement (en attendant les Lottie) */
+
+.scene[data-etat="repos"] img {
+  animation: repos 2.4s ease-in-out infinite;
+}
+
+.scene[data-etat="marche"] img {
+  animation: marche 0.6s ease-in-out infinite;
+}
+
+.scene[data-etat="attaque"] img {
+  animation: attaque 0.9s ease-in-out infinite;
+}
+
+@keyframes repos {
+  50% { transform: translateY(-8px) scaleY(1.03); }
+}
+
+@keyframes marche {
+  25% { transform: translateY(-10px) rotate(-3deg); }
+  75% { transform: translateY(-10px) rotate(3deg); }
+}
+
+.scene[data-etat="saut"] img {
+  animation: saut 1s ease-out infinite;
+}
+
+.scene[data-etat="degat"] img {
+  animation: degat 0.5s ease-in-out infinite;
+}
+
+@keyframes saut {
+  0%, 100% { transform: scaleY(0.9); }
+  40% { transform: translateY(-40px) scaleY(1.08); }
+}
+
+@keyframes degat {
+  25% { transform: translateX(-8px); opacity: 0.6; }
+  75% { transform: translateX(8px); }
+}
+
+@keyframes attaque {
+  40% { transform: rotate(-8deg) scaleX(0.95); }
+  60% { transform: rotate(10deg) translateX(10px); }
+}
+
+/* Accueil : jouer */
+
+.jouer-entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 2rem;
+}
+
+.jeu {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 2.5px solid var(--contour);
+  border-radius: var(--rayon);
+  background: var(--encre);
+  box-shadow: var(--ombre);
+}
+
+.jeu iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.jeu-mobile {
+  display: none;
+}
+
+.commandes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin-top: 2rem;
+  padding: 1rem 1.5rem;
+  border: 2.5px solid var(--contour);
+  border-radius: var(--rayon);
+  background: var(--blanc);
+  box-shadow: var(--ombre);
+  font-size: 0.9375rem;
+}
+
+.commandes h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.commandes dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+}
+
+.commandes div {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.commandes dd {
+  margin: 0;
+}
+
+/* Boutique (accueil et page) */
+
+.vitrine {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.objets {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.objets li {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem;
+}
+
+.objets .a-venir {
+  flex: none;
+  width: 4.5rem;
+  min-height: 4.5rem;
+  padding: 0;
+  border-radius: 14px;
+}
+
+/* Équipe */
+
+.equipe {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.equipe li {
+  padding: 1.25rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.equipe strong {
+  display: block;
+}
+
+.equipe .a-venir {
+  width: 5.5rem;
+  min-height: 5.5rem;
+  margin: 0 auto 0.75rem;
+  padding: 0;
+  border-radius: 50%;
+}
+
+/* Fin de page : pigmentation 100 % */
+
+main > .fin {
+  max-width: none;
+  background: var(--violet-900);
+  color: var(--blanc);
+  text-align: center;
+}
+
+.fin h2 {
+  font-family: var(--police-display);
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: 400;
+  color: var(--blanc);
+}
+
+.fin .surtitre {
+  color: var(--violet-150);
+}
+
+/* Tube de pigmentation, fixé sur le bord droit */
+
+.tube {
+  position: fixed;
+  top: 50%;
+  right: 1.75rem;
+  z-index: 40;
+  width: 2.75rem;
+  translate: 0 -50%;
+  text-align: center;
+}
+
+.tube__verre {
+  position: relative;
+  height: 13rem;
+  overflow: hidden;
+  border: 3px solid var(--contour);
+  border-top: 0;
+  border-radius: 0 0 999px 999px;
+  background: var(--blanc);
+}
+
+.tube__verre::before {
+  content: "";
+  position: absolute;
+  inset: 0 -3px auto;
+  height: 0.6rem;
+  border: 3px solid var(--contour);
+  border-radius: 6px;
+  background: var(--blanc);
+}
+
+.tube__liquide {
+  position: absolute;
+  inset: auto 4px 4px;
+  height: calc(var(--pigment, 0.12) * (100% - 1.25rem));
+  min-height: 1.4rem;
+  border-radius: 999px;
+  background: var(--violet-500);
+}
+
+.tube__valeur {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--violet-900);
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+/* Pages secondaires */
+
+.page-titre {
+  padding-bottom: 0;
+}
+
+.page-titre + section {
+  padding-top: 2.5rem;
+}
+
+.retour {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.retour:hover {
+  text-decoration: underline;
+}
+
+.frise {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: etape;
+}
+
+.frise li {
+  padding: 0.75rem 0.75rem 1.25rem;
+}
+
+.frise .a-venir {
+  min-height: 7rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.frise h3 {
+  font-size: 1.0625rem;
+  margin-bottom: 0.25rem;
+}
+
+.frise p {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.diorama {
+  position: relative;
+  min-height: 28rem;
+}
+
+.galerie--quatre {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.galerie .a-venir {
+  min-height: 9rem;
+}
+
+.galerie h3 {
+  margin: 1rem 0 0.25rem;
+  font-size: 1.0625rem;
+}
+
+.galerie p:not(.a-venir) {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.repere {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 2px solid var(--blanc);
+  border-radius: 50%;
+  background: var(--violet-900);
+  box-shadow: var(--ombre-petite);
+  color: var(--blanc);
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+main > .cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.cta h2 {
+  margin: 0;
+}
+
+/* Pied de page */
+
+.pied {
+  display: grid;
+  grid-template-columns: 1.3fr repeat(3, 1fr);
+  gap: 2rem;
+  padding: 3.5rem var(--marge);
+  border-top: 3px solid var(--contour);
+  background: var(--violet-900);
+  color: var(--blanc);
+  font-size: 0.875rem;
+}
+
+.pied img {
+  width: 6rem;
+  margin-bottom: 1rem;
+}
+
+.pied h2 {
+  margin-bottom: 0.75rem;
+  color: var(--blanc);
+  font: 700 1rem var(--police-titre);
+}
+
+.pied ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pied li + li {
+  margin-top: 0.4rem;
+}
+
+.pied a {
+  color: var(--blanc);
+  text-decoration: none;
+}
+
+.pied a:hover {
+  text-decoration: underline;
+}
+
+.pied p {
+  color: var(--violet-150);
+}
+
+/* Tablette */
+
+@media (max-width: 1024px) {
+  .hero,
+  .selection,
+  .vitrine {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+    text-align: center;
+  }
+
+  .hero p:not([class]) {
+    margin-inline: auto;
+  }
+
+  .hero .actions {
+    justify-content: center;
+  }
+
+  .equipe {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .galerie--quatre {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pied {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tube {
+    right: 0.75rem;
+    width: 2.25rem;
+  }
+
+  .tube__verre {
+    height: 10rem;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 720px) {
+  :root {
+    --hauteur-entete: 4rem;
+  }
+
+  body {
+    font-size: 1rem;
+  }
+
+  .entete {
+    justify-content: space-between;
+  }
+
+  .entete img {
+    width: 4.25rem;
+  }
+
+  .entete__menu {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 2px solid var(--contour);
+    border-radius: 12px;
+    background: var(--blanc);
+    box-shadow: var(--ombre-petite);
+    color: var(--violet-900);
+    font: 700 0.75rem var(--police-titre);
+    cursor: pointer;
+  }
+
+  .entete nav,
+  .entete > .bouton {
+    display: none;
+  }
+
+  .entete[data-ouvert] nav {
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    display: block;
+    padding: 1.5rem var(--marge) 2rem;
+    border-bottom: 3px solid var(--contour);
+    background: var(--violet-500);
+  }
+
+  .entete[data-ouvert] ul {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .etapes,
+  .galerie,
+  .galerie--quatre {
+    grid-template-columns: 1fr;
+  }
+
+  .scene {
+    min-height: 18rem;
+  }
+
+  .jeu {
+    display: none;
+  }
+
+  .jeu-mobile {
+    display: block;
+  }
+
+  .equipe {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pied {
+    grid-template-columns: 1fr;
+  }
+
+  .tube {
+    right: 0.5rem;
+    width: 1.75rem;
+  }
+
+  .tube__verre {
+    height: 7.5rem;
+  }
+
+  .tube__valeur {
+    font-size: 0.75rem;
+  }
+}
+
+/* Mouvement réduit : on coupe les animations décoratives */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

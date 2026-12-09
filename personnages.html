@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Les personnages de ColorHead : Mauvéine, les couleurs rivales et la Fiole</title>
+  <meta name="description" content="Découvre Mauvéine, la goutte de mauvéine héroïne de ColorHead, les couleurs rivales qui gardent le salon et la Fiole de Décolorant.">
+  <link rel="canonical" href="https://colorhead.netlify.app/personnages.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Les personnages de ColorHead : Mauvéine, les couleurs rivales et la Fiole">
+  <meta property="og:description" content="Découvre Mauvéine, la goutte de mauvéine héroïne de ColorHead, les couleurs rivales qui gardent le salon et la Fiole de Décolorant.">
+  <meta property="og:url" content="https://colorhead.netlify.app/personnages.html">
+  <meta property="og:image" content="https://colorhead.netlify.app/assets/img/mauveine.png">
+  <meta name="theme-color" content="#9867f7">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&amp;family=Knewave&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/personnages.js" defer></script>
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <a href="index.html"><img src="assets/img/logo.svg" alt="ColorHead, retour à l'accueil" width="1086" height="716"></a>
+    <button class="entete__menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html#concept">Le concept</a></li>
+        <li><a href="index.html#personnages">Personnages</a></li>
+        <li><a href="index.html#boutique">Boutique</a></li>
+      </ul>
+    </nav>
+    <a class="bouton bouton--clair" href="index.html#jouer">Jouer</a>
+  </header>
+
+  <main id="contenu">
+    <div class="page-titre">
+      <a class="retour" href="index.html">← Retour à l'accueil</a>
+      <h1>Sélection des personnages</h1>
+    </div>
+
+    <section aria-labelledby="titre-selection">
+      <h2 id="titre-selection" class="visuellement-cache">Choisis un personnage</h2>
+      <div class="selection" data-selection>
+        <div>
+          <ul class="choix" aria-label="Personnages" data-choix></ul>
+          <figure class="scene" data-scene data-etat="repos">
+            <img src="assets/img/mauveine.png" alt="Mauvéine, une goutte de colorant mauve au regard en coin." width="410" height="548">
+          </figure>
+          <ul class="etats" aria-label="Animation">
+            <li><button type="button" data-etat="repos" aria-pressed="true">Repos</button></li>
+            <li><button type="button" data-etat="marche" aria-pressed="false">Marche</button></li>
+            <li><button type="button" data-etat="saut" aria-pressed="false">Saut</button></li>
+            <li><button type="button" data-etat="attaque" aria-pressed="false">Attaque</button></li>
+            <li><button type="button" data-etat="degat" aria-pressed="false">Dégât</button></li>
+          </ul>
+        </div>
+        <div class="fiche" aria-live="polite">
+          <p class="surtitre" data-role>Héroïne</p>
+          <h3 data-nom>Mauvéine</h3>
+          <p data-description data-longue>Née en 1856 d'une expérience ratée de William Perkin, elle a fait porter du mauve à tout Londres avant de finir au fond d'une étagère. Rebelle et fière, elle compte bien le rappeler à tout le salon.</p>
+          <dl data-caracteristiques>
+            <dt>Arme</dt><dd>Pinceau et gouttes</dd>
+            <dt>Point faible</dt><dd>Chaleur, décolorant</dd>
+            <dt>Objectif</dt><dd>Teindre Manuel D.</dd>
+            <dt>Capacité</dt><dd>Double saut</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="titre-objets">
+      <h2 id="titre-objets">Les objets ralliés aux couleurs</h2>
+      <p class="intro">Les outils du salon ont choisi leur camp : celui des couleurs classiques.</p>
+      <ul class="galerie galerie--quatre">
+        <li class="carte"><p class="a-venir">Illustration</p><h3>Sèche-cheveux</h3></li>
+        <li class="carte"><p class="a-venir">Illustration</p><h3>Ciseaux</h3></li>
+        <li class="carte"><p class="a-venir">Illustration</p><h3>Peigne</h3></li>
+        <li class="carte"><p class="a-venir">Illustration</p><h3>Bombe de laque</h3></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div>
+      <img src="assets/img/logo-clair.svg" alt="ColorHead" width="1086" height="716">
+      <p>Un jeu du studio Tempest, HEH 2026</p>
+    </div>
+    <nav aria-labelledby="pied-equipe">
+      <h2 id="pied-equipe">L'équipe</h2>
+      <ul><li><a href="index.html#equipe">Voir l'équipe</a></li></ul>
+    </nav>
+    <nav aria-labelledby="pied-explorer">
+      <h2 id="pied-explorer">Explorer</h2>
+      <ul>
+        <li><a href="histoire.html">L'histoire</a></li>
+        <li><a href="personnages.html">Personnages</a></li>
+        <li><a href="boutique.html">Boutique et coulisses</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Crédits</h2>
+      <ul>
+        <li>Sons : freesound.org, Pixabay</li>
+        <li>Musiques : Bensound</li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

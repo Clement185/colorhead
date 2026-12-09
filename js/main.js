@@ -1,0 +1,71 @@
+// Menu mobile
+const entete = document.querySelector(".entete");
+const boutonMenu = document.querySelector(".entete__menu");
+
+boutonMenu.addEventListener("click", () => {
+  const ouvert = boutonMenu.getAttribute("aria-expanded") === "true";
+  boutonMenu.setAttribute("aria-expanded", String(!ouvert));
+  entete.toggleAttribute("data-ouvert", !ouvert);
+});
+
+document.addEventListener("keydown", (evenement) => {
+  if (evenement.key === "Escape" && entete.hasAttribute("data-ouvert")) {
+    boutonMenu.click();
+    boutonMenu.focus();
+  }
+});
+
+// Pigmentation : le fond passe du gris au lilas au fil du scroll,
+// et le tube se remplit en même temps (12 % en haut, 100 % en bas).
+const teintes = [
+  [238, 238, 240], // gris 100
+  [233, 229, 242], // gris 150
+  [217, 204, 251], // violet 150
+  [187, 159, 255], // violet 300
+];
+const tube = document.querySelector(".tube");
+const valeurTube = document.querySelector(".tube__valeur");
+
+function melanger(progression) {
+  const position = progression * (teintes.length - 1);
+  const index = Math.min(Math.floor(position), teintes.length - 2);
+  const t = position - index;
+  const [a, b] = [teintes[index], teintes[index + 1]];
+  return a.map((canal, i) => Math.round(canal + (b[i] - canal) * t));
+}
+
+function pigmenter() {
+  const hauteur = document.documentElement.scrollHeight - innerHeight;
+  const progression = hauteur > 0 ? Math.min(scrollY / hauteur, 1) : 0;
+  document.body.style.setProperty("--fond", `rgb(${melanger(progression)})`);
+
+  if (tube) {
+    const pigment = 0.12 + 0.88 * progression;
+    tube.style.setProperty("--pigment", pigment.toFixed(3));
+    valeurTube.textContent = `${Math.round(pigment * 100)} %`;
+  }
+}
+
+let enAttente = false;
+addEventListener("scroll", () => {
+  if (enAttente) return;
+  enAttente = true;
+  requestAnimationFrame(() => {
+    pigmenter();
+    enAttente = false;
+  });
+}, { passive: true });
+addEventListener("resize", pigmenter);
+pigmenter();
+
+// Mobile : copier l'adresse du site pour le rouvrir sur ordinateur
+const boutonCopier = document.querySelector("[data-copier-lien]");
+
+boutonCopier?.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(location.origin + location.pathname);
+    boutonCopier.textContent = "Lien copié";
+  } catch {
+    boutonCopier.textContent = location.host;
+  }
+});
