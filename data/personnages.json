@@ -12,12 +12,9 @@
         "Objectif": "Teindre Manuel D.",
         "Capacité": "Double saut"
       },
-      "image": "assets/img/persos/mauveine-pinceau.webp",
+      "image": "assets/img/persos/hero.webp",
       "alt": "Mauvéine, pinceau de coloration à la main.",
-      "poses": {
-        "repos": "assets/img/persos/mauveine-pinceau.webp",
-        "attaque": "assets/img/persos/mauveine-attaque.webp"
-      }
+      "poses": {}
     },
     {
       "nom": "Les couleurs rivales",
@@ -31,32 +28,32 @@
         "Objectif": "Garder le salon",
         "Capacité": "À définir"
       },
-      "image": "assets/img/persos/rivale-verte-ciseaux.webp",
+      "image": "assets/img/persos/ennemis-03.webp",
       "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main.",
       "poses": {},
       "couleurs": [
         {
           "nom": "Jaune",
           "teinte": "#f0d800",
-          "image": "assets/img/persos/rivale-jaune-ciseaux.webp",
+          "image": "assets/img/persos/ennemis-01.webp",
           "alt": "Une couleur rivale jaune qui coule, sourcils froncés, ciseaux à la main."
         },
         {
           "nom": "Bleue",
           "teinte": "#78a8d8",
-          "image": "assets/img/persos/rivale-bleue-ciseaux.webp",
+          "image": "assets/img/persos/ennemis-02.webp",
           "alt": "Une couleur rivale bleue qui coule, sourcils froncés, ciseaux à la main."
         },
         {
           "nom": "Verte",
           "teinte": "#c0d848",
-          "image": "assets/img/persos/rivale-verte-ciseaux.webp",
+          "image": "assets/img/persos/ennemis-03.webp",
           "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main."
         },
         {
           "nom": "Rouge",
           "teinte": "#f04848",
-          "image": "assets/img/persos/rivale-rouge-ciseaux.webp",
+          "image": "assets/img/persos/ennemis-04.webp",
           "alt": "Une couleur rivale rouge qui coule, sourcils froncés, ciseaux à la main."
         }
       ]
@@ -73,7 +70,7 @@
         "Objectif": "Tout décolorer",
         "Capacité": "À définir"
       },
-      "image": "assets/img/persos/fiole.svg",
+      "image": "assets/img/persos/ennemis-05.webp",
       "alt": "La Fiole de Décolorant, un erlenmeyer rempli de liquide crème, au regard mauvais.",
       "poses": {}
     }

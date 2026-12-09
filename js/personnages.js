@@ -1,6 +1,6 @@
 // Sélection de personnage : les données viennent de data/personnages.json.
 // "poses" associe un état (repos, attaque…) à une image ; sans pose dédiée,
-// l'image de base est animée en CSS. Les Lottie pourront prendre la même place.
+// l'image de base s'affiche. Les assets animés prendront la même place.
 
 const selection = document.querySelector("[data-selection]");
 
