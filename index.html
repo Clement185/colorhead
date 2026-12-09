@@ -22,11 +22,11 @@
   <script src="js/personnages.js" defer></script>
 </head>
 <body>
-  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <a href="#contenu">Aller au contenu</a>
 
-  <header class="entete">
+  <header>
     <a href="index.html"><img src="assets/img/logo.svg" alt="ColorHead, retour à l'accueil" width="1086" height="716"></a>
-    <button class="entete__menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <button type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
     <nav id="navigation" aria-label="Navigation principale">
       <ul>
         <li><a href="#concept">Le concept</a></li>
@@ -34,44 +34,46 @@
         <li><a href="#boutique">Boutique</a></li>
       </ul>
     </nav>
-    <a class="bouton bouton--clair" href="#jouer">Jouer</a>
+    <a class="bouton" href="#jouer">Jouer</a>
   </header>
 
   <div class="tube" aria-hidden="true">
-    <div class="tube__verre"><span class="tube__liquide"></span></div>
-    <span class="tube__valeur">0 %</span>
+    <div><span></span></div>
+    <span>0 %</span>
   </div>
 
   <main id="contenu">
     <section class="hero" aria-labelledby="titre-jeu">
       <div>
-        <p class="surtitre">Jeu de plateforme 2D</p>
-        <h1 id="titre-jeu">ColorHead</h1>
-        <p class="accroche">Plus de couleurs, moins de sérieux.</p>
+        <hgroup>
+          <p>Jeu de plateforme 2D</p>
+          <h1 id="titre-jeu">ColorHead</h1>
+          <p>Plus de couleurs, moins de sérieux.</p>
+        </hgroup>
         <p>Une goutte de colorant mauve, oubliée au fond de l'étagère, part reconquérir le salon de coiffure.</p>
-        <p class="actions">
+        <p>
           <a class="bouton" href="#jouer">Jouer</a>
           <a class="bouton bouton--secondaire" href="#concept">C'est quoi ColorHead ?</a>
         </p>
       </div>
       <figure>
-        <img src="assets/img/mauveine.png" alt="Mauvéine, une goutte de colorant mauve au regard en coin, sûre d'elle." width="410" height="548">
+        <img src="assets/img/persos/mauveine-pinceau.webp" alt="Mauvéine, une goutte de colorant mauve au regard en coin, pinceau de coloration à la main." width="530" height="553">
       </figure>
     </section>
 
     <section id="concept" aria-labelledby="titre-concept">
       <h2 id="titre-concept">Le premier colorant de synthèse veut sa revanche</h2>
-      <p class="intro">1856 : Perkin rate sa quinine et découvre la mauvéine. Aujourd'hui oubliée, elle traverse le salon pour colorer la tête de Manuel D.</p>
-      <ol class="etapes">
-        <li class="carte">
+      <p>1856 : Perkin rate sa quinine et découvre la mauvéine. Aujourd'hui oubliée, elle traverse le salon pour colorer la tête de Manuel D.</p>
+      <ol>
+        <li>
           <h3>1. Ramasse les tubes</h3>
           <p>Chaque tube de boue noire fait monter ta pigmentation.</p>
         </li>
-        <li class="carte">
+        <li>
           <h3>2. Remplis ta pigmentation</h3>
           <p>Passe du gris au vrai mauve sans perdre ton volume.</p>
         </li>
-        <li class="carte">
+        <li>
           <h3>3. Bats la Fiole à 70 %</h3>
           <p>Affronte la Fiole de Décolorant avec tes deux jauges à 70 % minimum.</p>
         </li>
@@ -81,41 +83,41 @@
 
     <section id="personnages" aria-labelledby="titre-personnages">
       <h2 id="titre-personnages">Choisis ta couleur</h2>
-      <div class="selection" data-selection>
+      <div data-selection>
         <div>
-          <figure class="scene" data-scene data-etat="repos">
-            <img src="assets/img/mauveine.png" alt="Mauvéine" width="410" height="548">
+          <figure data-scene data-etat="repos">
+            <img src="assets/img/persos/mauveine-pinceau.webp" alt="Mauvéine, pinceau de coloration à la main." width="530" height="553">
           </figure>
-          <ul class="etats" aria-label="Animation">
+          <ul aria-label="Animation">
             <li><button type="button" data-etat="repos" aria-pressed="true">Repos</button></li>
             <li><button type="button" data-etat="marche" aria-pressed="false">Marche</button></li>
             <li><button type="button" data-etat="attaque" aria-pressed="false">Attaque</button></li>
           </ul>
         </div>
-        <div class="fiche" data-fiche aria-live="polite">
-          <h3 data-nom>Mauvéine</h3>
-          <p class="surtitre" data-role>Héroïne</p>
+        <div aria-live="polite">
+          <hgroup>
+            <p data-role>Héroïne</p>
+            <h3 data-nom>Mauvéine</h3>
+          </hgroup>
           <p data-description>La première couleur de synthèse, oubliée au fond de l'étagère. Elle a un pinceau, un caractère bien trempé et une revanche à prendre.</p>
-          <ul class="choix" aria-label="Personnages" data-choix></ul>
+          <ul aria-label="Personnages" data-choix></ul>
           <p><a class="bouton bouton--secondaire" href="personnages.html">Voir plus : tous les personnages</a></p>
         </div>
       </div>
     </section>
 
     <section id="jouer" aria-labelledby="titre-jouer">
-      <div class="jouer-entete">
+      <header>
         <h2 id="titre-jouer">Joue dans le salon</h2>
         <p>Le jeu complet, directement sur cette page.</p>
-      </div>
-      <div class="jeu">
-        <iframe src="jeu/index.html" title="ColorHead, le jeu" loading="lazy" allow="fullscreen; gamepad"></iframe>
-      </div>
-      <div class="jeu-mobile carte">
+      </header>
+      <iframe src="jeu/index.html" title="ColorHead, le jeu" loading="lazy" allow="fullscreen; gamepad"></iframe>
+      <aside>
         <h3>Le jeu se joue au clavier</h3>
         <p>Ouvre le site sur ordinateur pour lancer la partie.</p>
         <button class="bouton" type="button" data-copier-lien>Copier le lien</button>
-      </div>
-      <div class="commandes">
+      </aside>
+      <div>
         <h3>Commandes</h3>
         <dl>
           <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>se déplacer</dd></div>
@@ -128,14 +130,14 @@
 
     <section id="boutique" aria-labelledby="titre-boutique">
       <h2 id="titre-boutique">Le jeu, en vrai</h2>
-      <div class="vitrine">
-        <p class="a-venir diorama">Photo du diorama du salon</p>
+      <div>
+        <figure>Photo du diorama du salon</figure>
         <div>
-          <p class="badge">Bientôt disponible</p>
-          <ul class="objets">
-            <li class="carte"><span class="a-venir" aria-hidden="true"></span>Figurine Mauvéine imprimée en 3D</li>
-            <li class="carte"><span class="a-venir" aria-hidden="true"></span>Stickers des couleurs rivales</li>
-            <li class="carte"><span class="a-venir" aria-hidden="true"></span>Pot de coloration « Mauvéine »</li>
+          <p><mark>Bientôt disponible</mark></p>
+          <ul>
+            <li><span aria-hidden="true"></span>Figurine Mauvéine imprimée en 3D</li>
+            <li><span aria-hidden="true"></span>Stickers des couleurs rivales</li>
+            <li><span aria-hidden="true"></span>Pot de coloration « Mauvéine »</li>
           </ul>
           <a class="bouton bouton--secondaire" href="boutique.html">Voir plus : la boutique</a>
         </div>
@@ -144,25 +146,27 @@
 
     <section id="equipe" aria-labelledby="titre-equipe">
       <h2 id="titre-equipe">Six couleurs, un jeu</h2>
-      <ul class="equipe">
-        <li class="carte"><span class="a-venir" aria-hidden="true"></span><strong>Guylian Dieu</strong>Game designer</li>
-        <li class="carte"><span class="a-venir" aria-hidden="true"></span><strong>Axel Wattiez</strong>Game designer</li>
-        <li class="carte"><span class="a-venir" aria-hidden="true"></span><strong>Mahault Manouvrier</strong>Graphiste 2D</li>
-        <li class="carte"><span class="a-venir" aria-hidden="true"></span><strong>Valentine Vander Elst</strong>Graphiste 2D</li>
-        <li class="carte"><span class="a-venir" aria-hidden="true"></span><strong>Clément Durand</strong>Web developer</li>
-        <li class="carte"><span class="a-venir" aria-hidden="true"></span><strong>Resul Aydin</strong>Artiste 3D</li>
+      <ul>
+        <li><span aria-hidden="true"></span><strong>Guylian Dieu</strong>Game designer</li>
+        <li><span aria-hidden="true"></span><strong>Axel Wattiez</strong>Game designer</li>
+        <li><span aria-hidden="true"></span><strong>Mahault Manouvrier</strong>Graphiste 2D</li>
+        <li><span aria-hidden="true"></span><strong>Valentine Vander Elst</strong>Graphiste 2D</li>
+        <li><span aria-hidden="true"></span><strong>Clément Durand</strong>Web developer</li>
+        <li><span aria-hidden="true"></span><strong>Resul Aydin</strong>Artiste 3D</li>
       </ul>
     </section>
 
     <section class="fin" aria-labelledby="titre-fin">
-      <p class="surtitre">Pigmentation 100 %</p>
-      <h2 id="titre-fin">Mauvéine est prête.</h2>
+      <hgroup>
+        <p>Pigmentation 100 %</p>
+        <h2 id="titre-fin">Mauvéine est prête.</h2>
+      </hgroup>
       <p>Tu as fait le plein de couleur : à toi de colorer Manuel D.</p>
-      <a class="bouton bouton--clair" href="#jouer">Jouer</a>
+      <a class="bouton" href="#jouer">Jouer</a>
     </section>
   </main>
 
-  <footer class="pied">
+  <footer>
     <div>
       <img src="assets/img/logo-clair.svg" alt="ColorHead" width="1086" height="716">
       <p>Un jeu du studio Tempest, HEH 2026</p>
