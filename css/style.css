@@ -12,6 +12,8 @@
   --contour: #111;
 
   --fond: var(--gris-100);
+  --texte: var(--encre);
+  --titre: var(--violet-900);
   --ombre: 5px 5px 0 var(--contour);
   --ombre-petite: 3px 3px 0 var(--contour);
   --rayon: 20px;
@@ -40,7 +42,7 @@ body {
   margin: 0;
   padding-top: var(--hauteur-entete);
   background: var(--fond);
-  color: var(--encre);
+  color: var(--texte);
   font: 1.125rem/1.6 var(--police-texte);
 }
 
@@ -56,7 +58,7 @@ h3 {
   margin: 0 0 0.5em;
   font-family: var(--police-titre);
   line-height: 1.15;
-  color: var(--violet-900);
+  color: var(--titre);
 }
 
 h1 {
@@ -79,7 +81,7 @@ p {
 }
 
 a {
-  color: var(--violet-900);
+  color: var(--titre);
 }
 
 :focus-visible {
@@ -107,6 +109,17 @@ kbd {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+/* Les blocs blancs gardent toujours le texte sombre,
+   quelle que soit la couleur du fond derrière eux. */
+
+.carte,
+.commandes,
+.fiche dl {
+  --texte: var(--encre);
+  --titre: var(--violet-900);
+  color: var(--texte);
 }
 
 /* Lien d'évitement */
@@ -298,7 +311,7 @@ main > section,
 
 .hero .accroche {
   font: 600 1.375rem var(--police-titre);
-  color: var(--violet-900);
+  color: var(--titre);
 }
 
 .hero p:not([class]) {
@@ -604,12 +617,13 @@ main > section,
   border-radius: 50%;
 }
 
+#equipe h2 {
+  color: var(--blanc);
+}
+
 /* Fin de page : pigmentation 100 % */
 
 main > .fin {
-  max-width: none;
-  background: var(--violet-900);
-  color: var(--blanc);
   text-align: center;
 }
 
@@ -617,11 +631,6 @@ main > .fin {
   font-family: var(--police-display);
   font-size: clamp(2.5rem, 6vw, 3.5rem);
   font-weight: 400;
-  color: var(--blanc);
-}
-
-.fin .surtitre {
-  color: var(--violet-150);
 }
 
 /* Tube de pigmentation, fixé sur le bord droit */
@@ -675,7 +684,7 @@ main > .fin {
 .tube__valeur {
   display: block;
   margin-top: 0.4rem;
-  color: var(--violet-900);
+  color: var(--titre);
   font-weight: 700;
   font-size: 0.875rem;
 }
