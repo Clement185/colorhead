@@ -33,12 +33,35 @@
         "Objectif": "Garder le salon",
         "Capacité": "À définir"
       },
-      "image": "assets/img/persos/rivale-verte.webp",
-      "alt": "Une couleur rivale verte qui coule, sourcils froncés.",
-      "poses": {
-        "repos": "assets/img/persos/rivale-verte.webp",
-        "attaque": "assets/img/persos/rivale-verte-ciseaux.webp"
-      }
+      "image": "assets/img/persos/rivale-verte-ciseaux.webp",
+      "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main.",
+      "poses": {},
+      "couleurs": [
+        {
+          "nom": "Jaune",
+          "teinte": "#f0d800",
+          "image": "assets/img/persos/rivale-jaune-ciseaux.webp",
+          "alt": "Une couleur rivale jaune qui coule, sourcils froncés, ciseaux à la main."
+        },
+        {
+          "nom": "Bleue",
+          "teinte": "#78a8d8",
+          "image": "assets/img/persos/rivale-bleue-ciseaux.webp",
+          "alt": "Une couleur rivale bleue qui coule, sourcils froncés, ciseaux à la main."
+        },
+        {
+          "nom": "Verte",
+          "teinte": "#c0d848",
+          "image": "assets/img/persos/rivale-verte-ciseaux.webp",
+          "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main."
+        },
+        {
+          "nom": "Rouge",
+          "teinte": "#f04848",
+          "image": "assets/img/persos/rivale-rouge-ciseaux.webp",
+          "alt": "Une couleur rivale rouge qui coule, sourcils froncés, ciseaux à la main."
+        }
+      ]
     },
     {
       "id": "fiole",
