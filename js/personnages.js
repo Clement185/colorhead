@@ -7,6 +7,7 @@ const selection = document.querySelector("[data-selection]");
 if (selection) {
   const scene = selection.querySelector("[data-scene]");
   const listeChoix = selection.querySelector("[data-choix]");
+  const listeCouleurs = selection.querySelector("[data-couleurs]");
   const champs = {
     nom: selection.querySelector("[data-nom]"),
     role: selection.querySelector("[data-role]"),
@@ -15,13 +16,15 @@ if (selection) {
   };
   const versionLongue = champs.description?.hasAttribute("data-longue");
   let personnageActuel = null;
+  let couleurActuelle = null;
 
   function afficherVisuel(personnage) {
-    const source = personnage.poses[scene.dataset.etat] || personnage.image;
+    const modele = couleurActuelle || personnage;
+    const source = personnage.poses[scene.dataset.etat] || modele.image;
     if (source) {
       const image = document.createElement("img");
       image.src = source;
-      image.alt = personnage.alt;
+      image.alt = modele.alt;
       scene.replaceChildren(image);
     } else {
       scene.replaceChildren(`Animation de ${personnage.nom} à venir`);
@@ -40,8 +43,37 @@ if (selection) {
     }
   }
 
+  // Les Rivales existent en plusieurs couleurs : une pastille par couleur.
+  function afficherCouleurs(personnage) {
+    if (!listeCouleurs) return;
+    const couleurs = personnage.couleurs || [];
+    couleurActuelle = couleurs.find((couleur) => couleur.image === personnage.image) || couleurs[0] || null;
+    listeCouleurs.hidden = couleurs.length === 0;
+    listeCouleurs.replaceChildren();
+
+    for (const couleur of couleurs) {
+      const pastille = document.createElement("button");
+      pastille.type = "button";
+      pastille.title = couleur.nom;
+      pastille.setAttribute("aria-label", couleur.nom);
+      pastille.setAttribute("aria-pressed", String(couleur === couleurActuelle));
+      pastille.style.setProperty("--teinte", couleur.teinte);
+      pastille.addEventListener("click", () => {
+        couleurActuelle = couleur;
+        afficherVisuel(personnage);
+        for (const autre of listeCouleurs.querySelectorAll("button")) {
+          autre.setAttribute("aria-pressed", String(autre === pastille));
+        }
+      });
+      const element = document.createElement("li");
+      element.append(pastille);
+      listeCouleurs.append(element);
+    }
+  }
+
   function choisir(personnage, bouton) {
     personnageActuel = personnage;
+    afficherCouleurs(personnage);
     champs.nom.textContent = personnage.nom;
     champs.role.textContent = personnage.role;
     champs.description.textContent = versionLongue ? personnage.description : personnage.resume;

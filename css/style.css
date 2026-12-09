@@ -179,7 +179,8 @@ body > header button {
 
 /* Boutons */
 
-.bouton {
+.bouton,
+.discret {
   display: inline-block;
   padding: 0.75rem 1.5rem;
   border: 2px solid var(--contour);
@@ -193,24 +194,26 @@ body > header button {
   transition: transform 0.15s, box-shadow 0.15s;
 }
 
-.bouton:hover {
+.bouton:hover,
+.discret:hover {
   transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 var(--contour);
 }
 
-.bouton:active {
+.bouton:active,
+.discret:active {
   transform: translate(2px, 2px);
   box-shadow: 1px 1px 0 var(--contour);
 }
 
-.bouton--secondaire {
+.discret {
   border-color: var(--violet-900);
   background: var(--blanc);
   box-shadow: none;
   color: var(--violet-900);
 }
 
-.bouton--secondaire:hover {
+.discret:hover {
   box-shadow: var(--ombre-petite);
 }
 
@@ -220,7 +223,7 @@ body > header .bouton,
   color: var(--violet-900);
 }
 
-p:has(> .bouton) {
+p:has(> .bouton, > .discret) {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
@@ -287,9 +290,9 @@ mark {
   text-align: center;
 }
 
-/* Accueil : hero */
+/* Accueil : en-tête de page */
 
-.hero {
+.accueil {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
@@ -297,7 +300,7 @@ mark {
   min-height: calc(100vh - var(--hauteur-entete));
 }
 
-.hero h1 {
+.accueil h1 {
   margin-bottom: 0.25rem;
   font-family: var(--police-display);
   font-size: clamp(3.5rem, 8vw, 6rem);
@@ -305,20 +308,20 @@ mark {
   text-transform: uppercase;
 }
 
-.hero h1 + p {
+.accueil h1 + p {
   font: 600 1.375rem var(--police-titre);
   color: var(--titre);
 }
 
-.hero hgroup + p {
+.accueil hgroup + p {
   max-width: 32rem;
 }
 
-.hero figure {
+.accueil figure {
   margin: 0;
 }
 
-.hero figure img {
+.accueil figure img {
   width: min(100%, 22rem);
   margin-inline: auto;
 }
@@ -373,7 +376,11 @@ mark {
   list-style: none;
 }
 
-[data-selection] ul:not([data-choix]) button {
+[data-selection] ul[hidden] {
+  display: none;
+}
+
+[data-selection] ul:not([data-choix], [data-couleurs]) button {
   padding: 0.4rem 1rem;
   border: 2px solid var(--violet-900);
   border-radius: 999px;
@@ -383,9 +390,26 @@ mark {
   cursor: pointer;
 }
 
-[data-selection] ul:not([data-choix]) [aria-pressed="true"] {
+[data-selection] ul:not([data-choix], [data-couleurs]) [aria-pressed="true"] {
   background: var(--violet-900);
   color: var(--blanc);
+}
+
+/* Pastilles de couleur des Rivales : la teinte vient de data/personnages.json */
+
+[data-couleurs] button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2.5px solid var(--contour);
+  border-radius: 50%;
+  background: var(--teinte);
+  cursor: pointer;
+}
+
+[data-couleurs] [aria-pressed="true"] {
+  border-width: 4px;
+  box-shadow: var(--ombre-petite);
+  transform: scale(1.15);
 }
 
 [data-choix] button {
@@ -617,7 +641,7 @@ main > .fin {
   text-align: center;
 }
 
-.fin p:has(> .bouton) {
+.fin p:has(> .bouton, > .discret) {
   justify-content: center;
 }
 
@@ -847,22 +871,22 @@ body > footer p {
 /* Tablette */
 
 @media (max-width: 1024px) {
-  .hero,
+  .accueil,
   [data-selection],
   #boutique > div {
     grid-template-columns: 1fr;
   }
 
-  .hero {
+  .accueil {
     min-height: auto;
     text-align: center;
   }
 
-  .hero hgroup + p {
+  .accueil hgroup + p {
     margin-inline: auto;
   }
 
-  .hero p:has(> .bouton) {
+  .accueil p:has(> .bouton, > .discret) {
     justify-content: center;
   }
 

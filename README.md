@@ -36,6 +36,7 @@ robots.txt, sitemap.xml  Prêts pour un futur référencement
 ## Travailler sur le site
 
 - HTML, CSS et JavaScript sans framework, sans étape de build.
+- Seulement 5 classes CSS, en français et sans tiret : `bouton`, `discret` (bouton secondaire), `accueil`, `tube`, `fin`. Une seule classe par élément. Le reste se cible par la structure HTML, les `id` et les attributs `data-`.
 - Tester en local avec Live Server (VS Code). Le JSON des personnages ne se charge pas en ouvrant le fichier directement.
 - On travaille sur la branche `dev`. Seule une fusion vers `main` publie le site sur Netlify, et chaque publication coûte 15 crédits : on ne fusionne qu'avec l'accord de Clément.
 
@@ -53,11 +54,13 @@ Mis à jour au fil du projet. Rendu et présentation : **vendredi 11 décembre 2
 - [x] Nav fixe, dégradé au scroll, tube de pigmentation
 - [x] Sélection de personnage (Mauvéine et Rivales avec leurs poses)
 - [x] Visuel de la Fiole de décolorant (SVG dans la sélection de personnage)
+- [x] Rivales : uniquement les visuels avec ciseaux, choix de la couleur par pastilles dans la sélection de personnage
 - [x] Section équipe
 - [x] Frise de l'histoire avec 4 images d'archives créditées
 - [x] Images optimisées en WebP
 - [x] Noindex, `robots.txt` et `sitemap.xml`
 - [x] README et AGENTS.md
+- [x] Classes renommées en français, une seule par élément (`discret`, `accueil`)
 
 ### À faire
 
