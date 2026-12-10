@@ -264,7 +264,7 @@ mark {
   padding: 0.25rem 0.75rem;
   border: 1.5px solid var(--contour);
   border-radius: 999px;
-  background: var(--violet-300);
+  background: var(--violet-150);
   color: var(--violet-900);
   font-weight: 700;
   font-size: 0.8125rem;
