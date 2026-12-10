@@ -102,3 +102,18 @@ boutonCopier?.addEventListener("click", async () => {
     boutonCopier.textContent = location.host;
   }
 });
+
+// Accueil : Mauvéine s'affiche d'abord en image fixe légère (rapide à charger),
+// puis l'animation la remplace une fois la page chargée, sauf si l'utilisateur
+// a demandé à réduire les animations.
+const imageAnimee = document.querySelector("img[data-anime]");
+
+if (imageAnimee && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  addEventListener("load", () => {
+    const animation = new Image();
+    animation.src = imageAnimee.dataset.anime;
+    animation.decode().then(() => {
+      imageAnimee.src = animation.src;
+    }).catch(() => {});
+  });
+}
