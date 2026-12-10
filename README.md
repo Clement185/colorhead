@@ -61,10 +61,11 @@ Mis à jour au fil du projet. Rendu et présentation : **vendredi 11 décembre 2
 - [x] Noindex, `robots.txt` et `sitemap.xml`
 - [x] README et AGENTS.md
 - [x] Classes renommées en français, une seule par élément (`discret`, `accueil`)
+- [x] Mauvéine : repos et marche en WebP animé (`hero-repos.webp`, `hero-marche.webp`), fixes si l'animation est réduite, idle en haut de l'accueil
 
 ### À faire
 
-- [ ] Animations Lottie, à brancher dans `data/personnages.json`
+- [ ] Autres animations (saut, attaque, dégât, Rivales, Fiole), à brancher dans `poses` de `data/personnages.json`
 - [ ] Export HTML5 du jeu dans `jeu/`
 - [ ] Photos du diorama et des objets dérivés
 - [ ] Croquis et illustrations de la frise « Mauvéine passe à l'action » (dont une vraie scène du combat contre la Fiole)
