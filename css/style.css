@@ -127,9 +127,6 @@ kbd {
   text-align: center;
 }
 
-/* Les blocs blancs gardent toujours le texte sombre,
-   quelle que soit la couleur du fond derrière eux. */
-
 section > ol > li,
 section > ul > li,
 #boutique li,
@@ -156,8 +153,6 @@ body > a:first-child {
 body > a:first-child:focus {
   top: 1rem;
 }
-
-/* En-tête : violet en permanence */
 
 body > header {
   position: fixed;
@@ -255,8 +250,6 @@ p:has(> .bouton, > .discret) {
   gap: 1rem;
 }
 
-/* Mise en page des sections */
-
 main > section,
 main > header {
   max-width: calc(var(--largeur) + 2 * var(--marge));
@@ -300,8 +293,6 @@ mark {
   text-transform: uppercase;
 }
 
-/* Emplacement d'un média encore en production */
-
 :where(figure:not([data-scene], :has(img)), #boutique li > span, #equipe li > span) {
   display: grid;
   place-items: center;
@@ -315,8 +306,6 @@ mark {
   font-weight: 700;
   text-align: center;
 }
-
-/* Accueil : en-tête de page */
 
 .accueil {
   display: grid;
@@ -334,7 +323,6 @@ mark {
   text-transform: uppercase;
 }
 
-/* Genre du jeu, dans le h1 pour le référencement, affiché comme un surtitre */
 .accueil h1 span {
   display: block;
   margin-bottom: 0.75rem;
@@ -343,7 +331,6 @@ mark {
   color: var(--texte);
 }
 
-/* 20 px, graisse normale : WAVE ne le prend plus pour un titre */
 .accueil h1 + p {
   font: 400 1.25rem var(--police-titre);
   color: var(--titre);
@@ -362,8 +349,6 @@ mark {
   margin-inline: auto;
 }
 
-/* Accueil : concept */
-
 #concept ol {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -377,8 +362,6 @@ mark {
   margin: 0;
   font-size: 1rem;
 }
-
-/* Sélection de personnage */
 
 [data-selection] {
   display: grid;
@@ -430,8 +413,6 @@ mark {
   background: var(--violet-900);
   color: var(--blanc);
 }
-
-/* Pastilles de couleur des Rivales : la teinte vient de data/personnages.json */
 
 [data-couleurs] button {
   width: 2.5rem;
@@ -500,8 +481,6 @@ mark {
   border-bottom: 0;
 }
 
-/* Accueil : jouer */
-
 #jouer > header {
   display: flex;
   flex-wrap: wrap;
@@ -560,8 +539,6 @@ mark {
   margin: 0;
 }
 
-/* Boutique (accueil et page) */
-
 #boutique > div {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
@@ -592,8 +569,6 @@ mark {
   border-radius: 14px;
 }
 
-/* Équipe */
-
 #equipe ul {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -621,8 +596,6 @@ mark {
   border-radius: 50%;
 }
 
-/* Fin de page : pigmentation 100 % */
-
 main > .fin {
   text-align: center;
 }
@@ -636,8 +609,6 @@ main > .fin {
   font-size: clamp(2.5rem, 6vw, 3.5rem);
   font-weight: 400;
 }
-
-/* Tube de pigmentation, fixé sur le bord droit */
 
 .tube {
   position: fixed;
@@ -692,8 +663,6 @@ main > .fin {
   font-weight: 700;
   font-size: 0.875rem;
 }
-
-/* Pages secondaires */
 
 main > header {
   padding-bottom: 0;
@@ -807,8 +776,6 @@ figure > span {
   font-size: 0.875rem;
 }
 
-/* Pied de page */
-
 body > footer {
   display: grid;
   grid-template-columns: 1.3fr repeat(3, 1fr);
@@ -854,8 +821,6 @@ body > footer p {
   color: var(--violet-150);
 }
 
-/* Tablette */
-
 @media (max-width: 1024px) {
   .accueil,
   [data-selection],
@@ -897,8 +862,6 @@ body > footer p {
     height: 10rem;
   }
 }
-
-/* Mobile */
 
 @media (max-width: 720px) {
   :root {
@@ -990,8 +953,6 @@ body > footer p {
     font-size: 0.75rem;
   }
 }
-
-/* Mouvement réduit : on coupe les animations décoratives */
 
 @media (prefers-reduced-motion: reduce) {
   html {
