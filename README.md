@@ -63,6 +63,7 @@ Mis à jour au fil du projet. Rendu et présentation : **vendredi 11 décembre 2
 - [x] Classes renommées en français, une seule par élément (`discret`, `accueil`)
 - [x] Mauvéine : repos et marche en WebP animé (`hero-repos.webp`, `hero-marche.webp`), fixes si l'animation est réduite, idle en haut de l'accueil
 - [x] Retours W3C, WAVE, Alyze et OpenGraph : titles et description raccourcis, mots-clés revus, contraste du badge, og:site_name, twitter:card, JSON-LD VideoGame
+- [x] Deuxième passe : h1 enrichi, slogan allégé, « Six couleurs, un jeu » en couleur automatique, mots-clés recentrés sur jeu de plateforme et Mauvéine, image de partage 1200 × 630 (`assets/img/partage.jpg`, provisoire en attendant les graphistes)
 
 ### À faire
 
