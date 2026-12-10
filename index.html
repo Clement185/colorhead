@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>ColorHead, le jeu de plateforme 2D de Mauvéine</title>
-  <meta name="description" content="ColorHead est un jeu de plateforme 2D : Mauvéine, premier colorant de synthèse (1856), part colorer la tête de Manuel D. Un jeu plein de couleurs.">
+  <meta name="description" content="ColorHead, le jeu de plateforme 2D où Mauvéine, premier colorant de synthèse (1856), part colorer la tête de Manuel D.">
   <link rel="canonical" href="https://colorhead.netlify.app/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ColorHead, plus de couleurs, moins de sérieux">
@@ -34,9 +34,9 @@
   </script>
   <meta name="theme-color" content="#9867f7">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&amp;family=Knewave&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dynapuff.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/knewave.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
   <script src="js/personnages.js" defer></script>
@@ -76,10 +76,7 @@
         </p>
       </div>
       <figure>
-        <picture>
-          <source srcset="assets/img/persos/hero.webp" media="(prefers-reduced-motion: reduce)" width="554" height="471">
-          <img src="assets/img/persos/hero-repos.webp" alt="Mauvéine, une goutte de colorant mauve au regard en coin, pinceau de coloration à la main." width="548" height="378">
-        </picture>
+        <img src="assets/img/persos/hero-repos-fixe.webp" data-anime="assets/img/persos/hero-repos.webp" alt="Mauvéine, une goutte de colorant mauve au regard en coin, pinceau de coloration à la main." width="548" height="378" fetchpriority="high">
       </figure>
     </section>
 
