@@ -1,8 +1,10 @@
 // Sélection de personnage : les données viennent de data/personnages.json.
 // "poses" associe un état (repos, attaque…) à une image ; sans pose dédiée,
-// l'image de base s'affiche. Les assets animés prendront la même place.
+// l'image de base s'affiche. Les poses animées (WebP) restent fixes si
+// l'utilisateur a demandé à réduire les animations.
 
 const selection = document.querySelector("[data-selection]");
+const sansAnimation = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 if (selection) {
   const scene = selection.querySelector("[data-scene]");
@@ -21,7 +23,8 @@ if (selection) {
   function afficherVisuel(personnage) {
     const modele = couleurActuelle || personnage;
     const image = document.createElement("img");
-    image.src = personnage.poses[scene.dataset.etat] || modele.image;
+    const pose = sansAnimation.matches ? null : personnage.poses[scene.dataset.etat];
+    image.src = pose || modele.image;
     image.alt = modele.alt;
     scene.replaceChildren(image);
   }

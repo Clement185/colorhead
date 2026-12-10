@@ -14,7 +14,10 @@
       },
       "image": "assets/img/persos/hero.webp",
       "alt": "Mauvéine, pinceau de coloration à la main.",
-      "poses": {}
+      "poses": {
+        "repos": "assets/img/persos/hero-repos.webp",
+        "marche": "assets/img/persos/hero-marche.webp"
+      }
     },
     {
       "nom": "Les couleurs rivales",

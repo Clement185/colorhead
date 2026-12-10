@@ -320,7 +320,7 @@ mark {
 }
 
 .accueil figure img {
-  width: min(100%, 22rem);
+  width: min(100%, 30rem);
   margin-inline: auto;
 }
 
