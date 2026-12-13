@@ -126,3 +126,16 @@ boutonJeu?.addEventListener("click", () => {
   boutonJeu.textContent = "Recommencer";
   cadreJeu.focus();
 });
+
+const scene3d = document.querySelector("model-viewer");
+
+if (scene3d) {
+  new IntersectionObserver((entrees, observateur) => {
+    if (!entrees.some((entree) => entree.isIntersecting)) return;
+    observateur.disconnect();
+    const script = document.createElement("script");
+    script.type = "module";
+    script.src = "https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js";
+    document.head.append(script);
+  }, { rootMargin: "400px" }).observe(scene3d);
+}

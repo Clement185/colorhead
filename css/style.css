@@ -1046,3 +1046,7 @@ model-viewer p {
   height: 26rem;
   margin-top: 0;
 }
+
+model-viewer:not(:defined) > div {
+  display: none;
+}

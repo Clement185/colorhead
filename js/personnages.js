@@ -27,12 +27,16 @@ if (selection) {
 
   function afficherVisuel(personnage) {
     const modele = couleurActuelle || personnage;
-    const image = document.createElement("img");
+    const image = scene.querySelector("img") || scene.appendChild(document.createElement("img"));
     const poses = modele.poses || personnage.poses;
     const pose = sansAnimation.matches ? null : poses[scene.dataset.etat];
-    image.src = pose || modele.image;
+    image.loading = "lazy";
+    image.onload = () => {
+      image.width = image.naturalWidth;
+      image.height = image.naturalHeight;
+    };
     image.alt = modele.alt;
-    scene.replaceChildren(image);
+    image.src = pose || modele.image;
   }
 
   function afficherFiche(fiche) {
