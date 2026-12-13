@@ -566,6 +566,15 @@ mark {
   border-radius: 14px;
 }
 
+#boutique li > img {
+  flex: none;
+  width: 4.5rem;
+  height: 4.5rem;
+  border: 2px solid var(--contour);
+  border-radius: 14px;
+  object-fit: cover;
+}
+
 #equipe ul {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -739,13 +748,20 @@ section > figure,
   min-height: 28rem;
 }
 
-main > header ~ section > figure:has(img) {
+main > header ~ section > figure:has(img),
+#boutique figure:has(img) {
   min-height: 0;
-  max-width: 36rem;
-  margin: 2rem auto 0;
+  margin: 2rem 0 0;
 }
 
-main > header ~ section > figure img {
+figure:has(img[src*="croquis"]) {
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+main > header ~ section > figure img,
+#boutique figure img {
+  width: 100%;
   border: 2px solid var(--contour);
   border-radius: var(--rayon);
 }
@@ -764,9 +780,17 @@ main > header ~ section > ul figure:has(img) {
   margin: 0;
 }
 
-main > header ~ section > ul figure img {
+main > header ~ section > ul figure img[src$=".svg"] {
   width: auto;
   max-height: 9rem;
+}
+
+main > header ~ section > ul figure img:not([src$=".svg"]) {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 2px solid var(--contour);
+  border-radius: 14px;
+  object-fit: cover;
 }
 
 main > header ~ section > ul h3 {
