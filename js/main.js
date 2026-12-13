@@ -117,3 +117,12 @@ for (const bouton of document.querySelectorAll("model-viewer button[aria-control
     document.getElementById(bouton.getAttribute("aria-controls")).hidden = ouvert;
   });
 }
+
+const boutonJeu = document.querySelector("[data-lancer-jeu]");
+const cadreJeu = document.querySelector("iframe[data-src]");
+
+boutonJeu?.addEventListener("click", () => {
+  cadreJeu.src = cadreJeu.dataset.src;
+  boutonJeu.textContent = "Recommencer";
+  cadreJeu.focus();
+});

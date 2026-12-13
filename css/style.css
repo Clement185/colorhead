@@ -943,7 +943,8 @@ body > footer p {
     min-height: 18rem;
   }
 
-  #jouer iframe {
+  #jouer iframe,
+  [data-lancer-jeu] {
     display: none;
   }
 
