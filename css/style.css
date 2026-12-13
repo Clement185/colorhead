@@ -290,7 +290,7 @@ mark {
   text-transform: uppercase;
 }
 
-:where(figure:not([data-scene], :has(img)), #boutique li > span) {
+:where(figure:not([data-scene], :has(img))) {
   display: grid;
   place-items: center;
   min-height: 12rem;
@@ -556,14 +556,6 @@ mark {
   gap: 1rem;
   align-items: center;
   padding: 0.75rem;
-}
-
-#boutique li > span {
-  flex: none;
-  width: 4.5rem;
-  min-height: 4.5rem;
-  padding: 0;
-  border-radius: 14px;
 }
 
 #boutique li > img {
