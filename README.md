@@ -69,7 +69,7 @@ Mis à jour au fil du projet. Rendu et présentation : **vendredi 11 décembre 2
 
 ### À faire
 
-- [ ] Autres animations (saut, attaque, dégât, Rivales, Fiole), à brancher dans `poses` de `data/personnages.json`
+- [x] Animations branchées dans `poses` de `data/personnages.json` : Mauvéine (saut, attaque, mort), Rivales en 4 couleurs (marche, attaque, mort, sprites du jeu), Fiole (marche, attaque). Bouton « Dégât » renommé « Mort »
 - [ ] Export HTML5 du jeu dans `jeu/`
 - [ ] Photos du diorama et des objets dérivés
 - [ ] Croquis et illustrations de la frise « Mauvéine passe à l'action » (dont une vraie scène du combat contre la Fiole)

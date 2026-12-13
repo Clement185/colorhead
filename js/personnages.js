@@ -23,7 +23,9 @@ if (selection) {
   function afficherVisuel(personnage) {
     const modele = couleurActuelle || personnage;
     const image = document.createElement("img");
-    const pose = sansAnimation.matches ? null : personnage.poses[scene.dataset.etat];
+    // Les Rivales ont leurs poses par couleur, les autres au niveau du personnage.
+    const poses = modele.poses || personnage.poses;
+    const pose = sansAnimation.matches ? null : poses[scene.dataset.etat];
     image.src = pose || modele.image;
     image.alt = modele.alt;
     scene.replaceChildren(image);

@@ -16,7 +16,10 @@
       "alt": "Mauvéine, pinceau de coloration à la main.",
       "poses": {
         "repos": "assets/img/persos/hero-repos.webp",
-        "marche": "assets/img/persos/hero-marche.webp"
+        "marche": "assets/img/persos/hero-marche.webp",
+        "saut": "assets/img/persos/hero-saut.webp",
+        "attaque": "assets/img/persos/hero-attaque.webp",
+        "mort": "assets/img/persos/hero-mort.webp"
       }
     },
     {
@@ -39,25 +42,45 @@
           "nom": "Jaune",
           "teinte": "#f0d800",
           "image": "assets/img/persos/ennemis-01.webp",
-          "alt": "Une couleur rivale jaune qui coule, sourcils froncés, ciseaux à la main."
+          "alt": "Une couleur rivale jaune qui coule, sourcils froncés, ciseaux à la main.",
+          "poses": {
+            "marche": "assets/img/persos/rivale-jaune-marche.webp",
+            "attaque": "assets/img/persos/rivale-jaune-attaque.webp",
+            "mort": "assets/img/persos/rivale-jaune-mort.webp"
+          }
         },
         {
           "nom": "Bleue",
           "teinte": "#78a8d8",
           "image": "assets/img/persos/ennemis-02.webp",
-          "alt": "Une couleur rivale bleue qui coule, sourcils froncés, ciseaux à la main."
+          "alt": "Une couleur rivale bleue qui coule, sourcils froncés, ciseaux à la main.",
+          "poses": {
+            "marche": "assets/img/persos/rivale-bleue-marche.webp",
+            "attaque": "assets/img/persos/rivale-bleue-attaque.webp",
+            "mort": "assets/img/persos/rivale-bleue-mort.webp"
+          }
         },
         {
           "nom": "Verte",
           "teinte": "#c0d848",
           "image": "assets/img/persos/ennemis-03.webp",
-          "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main."
+          "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main.",
+          "poses": {
+            "marche": "assets/img/persos/rivale-verte-marche.webp",
+            "attaque": "assets/img/persos/rivale-verte-attaque.webp",
+            "mort": "assets/img/persos/rivale-verte-mort.webp"
+          }
         },
         {
           "nom": "Rouge",
           "teinte": "#f04848",
           "image": "assets/img/persos/ennemis-04.webp",
-          "alt": "Une couleur rivale rouge qui coule, sourcils froncés, ciseaux à la main."
+          "alt": "Une couleur rivale rouge qui coule, sourcils froncés, ciseaux à la main.",
+          "poses": {
+            "marche": "assets/img/persos/rivale-rouge-marche.webp",
+            "attaque": "assets/img/persos/rivale-rouge-attaque.webp",
+            "mort": "assets/img/persos/rivale-rouge-mort.webp"
+          }
         }
       ]
     },
@@ -75,7 +98,10 @@
       },
       "image": "assets/img/persos/ennemis-05.webp",
       "alt": "La Fiole de Décolorant, un erlenmeyer rempli de liquide crème, au regard mauvais.",
-      "poses": {}
+      "poses": {
+        "marche": "assets/img/persos/fiole-marche.webp",
+        "attaque": "assets/img/persos/fiole-attaque.webp"
+      }
     }
   ]
 }
