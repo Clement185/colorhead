@@ -1,6 +1,6 @@
-/* ColorHead — feuille de style du site promotionnel */
+/* ColorHead : feuille de style */
 
-/* Polices hébergées sur le site (Google Fonts, licence SIL OFL), jeu de caractères latin */
+/* Polices (Google Fonts, SIL OFL) */
 @font-face {
   font-family: "Knewave";
   font-style: normal;
@@ -45,7 +45,7 @@
   --ombre-petite: 3px 3px 0 var(--contour);
   --rayon: 20px;
 
-  --police-display: "Knewave", "Comic Sans MS", cursive;
+  --police-affiche: "Knewave", "Comic Sans MS", cursive;
   --police-titre: "DynaPuff", "Trebuchet MS", sans-serif;
   --police-texte: "Nunito", "Segoe UI", Arial, sans-serif;
 
@@ -103,7 +103,7 @@ h3 {
   font-weight: 600;
 }
 
-/* Nom du personnage : un h2 sur la page Personnages, au format d'un h3. */
+/* Nom du perso (h2, taille h3) */
 h2[data-nom] {
   font-size: 1.375rem;
 }
@@ -322,7 +322,7 @@ mark {
 
 .accueil h1 {
   margin-bottom: 0.25rem;
-  font-family: var(--police-display);
+  font-family: var(--police-affiche);
   font-size: clamp(3.5rem, 8vw, 6rem);
   font-weight: 400;
   text-transform: uppercase;
@@ -603,7 +603,7 @@ main > .fin {
 }
 
 .fin h2 {
-  font-family: var(--police-display);
+  font-family: var(--police-affiche);
   font-size: clamp(2.5rem, 6vw, 3.5rem);
   font-weight: 400;
 }
@@ -711,7 +711,7 @@ main > header ~ section > ol img {
   object-fit: cover;
 }
 
-/* Illustrations vectorielles : en entier, sur le fond mauve clair. */
+/* Frise : illustrations SVG */
 main > header ~ section > ol img[src$=".svg"] {
   padding: 1rem;
   background: var(--violet-150);
@@ -748,7 +748,7 @@ section > figure,
   min-height: 28rem;
 }
 
-/* Planche de croquis : une image entière, centrée. */
+/* Croquis */
 main > header ~ section > figure:has(img) {
   min-height: 0;
   max-width: 36rem;

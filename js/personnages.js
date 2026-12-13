@@ -1,7 +1,4 @@
-// Sélection de personnage : les données viennent de data/personnages.json.
-// "poses" associe un état (repos, attaque…) à une image ; sans pose dédiée,
-// l'image de base s'affiche. Les poses animées (WebP) restent fixes si
-// l'utilisateur a demandé à réduire les animations.
+// Sélection de personnage (données dans data/personnages.json)
 
 const selection = document.querySelector("[data-selection]");
 const sansAnimation = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -21,8 +18,7 @@ if (selection) {
   let personnageActuel = null;
   let couleurActuelle = null;
 
-  // Seules les animations du personnage ont un bouton ; si l'animation en cours
-  // n'existe pas pour lui, on passe à la première disponible.
+  // Boutons des animations du perso uniquement
   function afficherEtats(personnage) {
     const poses = (couleurActuelle || personnage).poses;
     const disponibles = [...boutonsEtat].filter((bouton) => bouton.dataset.etat in poses);
@@ -35,7 +31,7 @@ if (selection) {
   function afficherVisuel(personnage) {
     const modele = couleurActuelle || personnage;
     const image = document.createElement("img");
-    // Les Rivales ont leurs poses par couleur, les autres au niveau du personnage.
+    // Rivales : une pose par couleur
     const poses = modele.poses || personnage.poses;
     const pose = sansAnimation.matches ? null : poses[scene.dataset.etat];
     image.src = pose || modele.image;
@@ -55,7 +51,7 @@ if (selection) {
     }
   }
 
-  // Les Rivales existent en plusieurs couleurs : une pastille par couleur.
+  // Pastilles de couleur des Rivales
   function afficherCouleurs(personnage) {
     const couleurs = personnage.couleurs || [];
     couleurActuelle = couleurs.find((couleur) => couleur.image === personnage.image) || couleurs[0] || null;
@@ -113,7 +109,7 @@ if (selection) {
       choisir(personnages[0], listeChoix.querySelector("button"));
     })
     .catch(() => {
-      // Sans les données (fichier ouvert hors serveur), la fiche statique reste affichée.
+      // sans serveur : on garde la fiche du HTML
     });
 
   function choisirEtat(bouton) {

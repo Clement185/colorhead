@@ -15,9 +15,7 @@ document.addEventListener("keydown", (evenement) => {
   }
 });
 
-// Pigmentation : le fond passe du gris au violet foncé au fil du scroll,
-// et le tube se remplit en même temps (0 % en haut, 100 % en bas).
-// Le tube n'apparaît qu'au premier scroll.
+// Pigmentation : fond gris -> violet et tube qui se remplit au scroll
 const teintes = [
   [238, 238, 240], // gris 100
   [233, 229, 242], // gris 150
@@ -40,7 +38,7 @@ function melanger(progression) {
   return a.map((canal, i) => Math.round(canal + (b[i] - canal) * t));
 }
 
-// Contraste WCAG entre deux couleurs
+// Contraste (WCAG)
 function luminance(couleur) {
   const [r, g, b] = couleur.map((canal) => {
     const c = canal / 255;
@@ -54,9 +52,7 @@ function contraste(a, b) {
   return (claire + 0.05) / (sombre + 0.05);
 }
 
-// Le texte passe en blanc quand le fond devient trop foncé,
-// et les titres quittent le violet foncé quand il n'est plus lisible
-// (3:1 suffit pour les grands titres selon les WCAG, 4,5:1 pour le texte courant).
+// Texte en blanc si le fond est trop foncé
 function couleursTexte(fond) {
   const texte = contraste(fond, encre) >= contraste(fond, blanc) ? encre : blanc;
   const titre = contraste(fond, violetTitre) >= 3 ? violetTitre : texte;
@@ -91,7 +87,7 @@ addEventListener("scroll", () => {
 addEventListener("resize", pigmenter);
 pigmenter();
 
-// Mobile : copier l'adresse du site pour le rouvrir sur ordinateur
+// Mobile : copier le lien
 const boutonCopier = document.querySelector("[data-copier-lien]");
 
 boutonCopier?.addEventListener("click", async () => {
@@ -103,9 +99,7 @@ boutonCopier?.addEventListener("click", async () => {
   }
 });
 
-// Accueil : Mauvéine s'affiche d'abord en image fixe légère (rapide à charger),
-// puis l'animation la remplace une fois la page chargée, sauf si l'utilisateur
-// a demandé à réduire les animations.
+// Accueil : image fixe d'abord, animation après le chargement
 const imageAnimee = document.querySelector("img[data-anime]");
 
 if (imageAnimee && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
