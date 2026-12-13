@@ -17,8 +17,20 @@ if (selection) {
     fiche: selection.querySelector("[data-caracteristiques]"),
   };
   const versionLongue = champs.description?.hasAttribute("data-longue");
+  const boutonsEtat = selection.querySelectorAll("button[data-etat]");
   let personnageActuel = null;
   let couleurActuelle = null;
+
+  // Seules les animations du personnage ont un bouton ; si l'animation en cours
+  // n'existe pas pour lui, on passe à la première disponible.
+  function afficherEtats(personnage) {
+    const poses = (couleurActuelle || personnage).poses;
+    const disponibles = [...boutonsEtat].filter((bouton) => bouton.dataset.etat in poses);
+    for (const bouton of boutonsEtat) {
+      bouton.parentElement.hidden = !disponibles.includes(bouton);
+    }
+    if (disponibles.length && !(scene.dataset.etat in poses)) choisirEtat(disponibles[0]);
+  }
 
   function afficherVisuel(personnage) {
     const modele = couleurActuelle || personnage;
@@ -77,6 +89,7 @@ if (selection) {
     champs.role.textContent = personnage.role;
     champs.description.textContent = versionLongue ? personnage.description : personnage.resume;
     afficherFiche(personnage.fiche);
+    afficherEtats(personnage);
     afficherVisuel(personnage);
 
     for (const autre of listeChoix.querySelectorAll("button")) {
@@ -103,14 +116,17 @@ if (selection) {
       // Sans les données (fichier ouvert hors serveur), la fiche statique reste affichée.
     });
 
-  const boutonsEtat = selection.querySelectorAll("button[data-etat]");
+  function choisirEtat(bouton) {
+    scene.dataset.etat = bouton.dataset.etat;
+    for (const autre of boutonsEtat) {
+      autre.setAttribute("aria-pressed", String(autre === bouton));
+    }
+  }
+
   for (const bouton of boutonsEtat) {
     bouton.addEventListener("click", () => {
-      scene.dataset.etat = bouton.dataset.etat;
+      choisirEtat(bouton);
       if (personnageActuel) afficherVisuel(personnageActuel);
-      for (const autre of boutonsEtat) {
-        autre.setAttribute("aria-pressed", String(autre === bouton));
-      }
     });
   }
 }

@@ -69,7 +69,7 @@ Mis à jour au fil du projet. Rendu et présentation : **vendredi 11 décembre 2
 
 ### À faire
 
-- [x] Animations branchées dans `poses` de `data/personnages.json` : Mauvéine (saut, attaque, mort), Rivales en 4 couleurs (marche, attaque, mort, sprites du jeu), Fiole (marche, attaque). Bouton « Dégât » renommé « Mort »
+- [x] Animations branchées dans `poses` de `data/personnages.json` : Mauvéine (saut, attaque, mort), Rivales en 4 couleurs (marche, attaque, mort, sprites du jeu), Fiole (marche, attaque). Bouton « Dégât » renommé « Mort ». WebP sans perte, même cadre pour toutes les poses de Mauvéine, seuls les boutons des animations existantes s'affichent. À remplacer par des exports 2x pour plus de netteté
 - [ ] Export HTML5 du jeu dans `jeu/`
 - [ ] Photos du diorama et des objets dérivés
 - [ ] Croquis et illustrations de la frise « Mauvéine passe à l'action » (dont une vraie scène du combat contre la Fiole)
