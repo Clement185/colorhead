@@ -748,6 +748,18 @@ section > figure,
   min-height: 28rem;
 }
 
+/* Planche de croquis : une image entière, centrée. */
+main > header ~ section > figure:has(img) {
+  min-height: 0;
+  max-width: 36rem;
+  margin: 2rem auto 0;
+}
+
+main > header ~ section > figure img {
+  border: 2px solid var(--contour);
+  border-radius: var(--rayon);
+}
+
 main > header ~ section > ul:has(> li:nth-child(4)) {
   grid-template-columns: repeat(4, 1fr);
 }
