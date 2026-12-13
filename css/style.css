@@ -713,6 +713,13 @@ main > header ~ section > ol img {
   object-fit: cover;
 }
 
+/* Illustrations vectorielles : en entier, sur le fond mauve clair. */
+main > header ~ section > ol img[src$=".svg"] {
+  padding: 1rem;
+  background: var(--violet-150);
+  object-fit: contain;
+}
+
 main > header ~ section > ol + p {
   margin-top: 1.5rem;
   font-size: 0.8125rem;
