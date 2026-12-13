@@ -7,10 +7,9 @@
       "resume": "La première couleur de synthèse, oubliée au fond de l'étagère. Elle a un pinceau, un caractère bien trempé et une revanche à prendre.",
       "description": "Née en 1856 d'une expérience ratée de William Perkin, elle a fait porter du mauve à tout Londres avant de finir au fond d'une étagère. Rebelle et fière, elle compte bien le rappeler à tout le salon.",
       "fiche": {
-        "Arme": "Pinceau et gouttes",
-        "Point faible": "Chaleur, décolorant",
-        "Objectif": "Teindre Manuel D.",
-        "Capacité": "Double saut"
+        "Arme": "Pinceau",
+        "Point faible": "Décolorant",
+        "Objectif": "Teindre Manuel D."
       },
       "image": "assets/img/persos/hero.webp",
       "alt": "Mauvéine, pinceau de coloration à la main.",
@@ -31,8 +30,7 @@
       "fiche": {
         "Arme": "Ciseaux du salon",
         "Point faible": "Le pinceau de Mauvéine",
-        "Objectif": "Garder le salon",
-        "Capacité": "À définir"
+        "Objectif": "Garder le salon"
       },
       "image": "assets/img/persos/ennemis-03.webp",
       "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main.",
@@ -92,9 +90,8 @@
       "description": "Posée au bout du salon, elle efface toutes les teintes. Seule une Mauvéine pigmentée à 70 % peut lui tenir tête.",
       "fiche": {
         "Arme": "Jet de décolorant",
-        "Point faible": "Mauvéine à 70 %",
-        "Objectif": "Tout décolorer",
-        "Capacité": "À définir"
+        "Point faible": "Aucun",
+        "Objectif": "Tout décolorer"
       },
       "image": "assets/img/persos/ennemis-05.webp",
       "alt": "La Fiole de Décolorant, un erlenmeyer rempli de liquide crème, au regard mauvais.",
