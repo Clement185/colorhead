@@ -69,15 +69,15 @@ Mis à jour au fil du projet. Rendu et présentation : **vendredi 11 décembre 2
 
 ### À faire
 
-- [x] Animations branchées dans `poses` de `data/personnages.json` : Mauvéine (saut, attaque, mort), Rivales en 4 couleurs (marche, attaque, mort, sprites du jeu), Fiole (marche, attaque). Bouton « Dégât » renommé « Mort ». WebP sans perte, même cadre pour toutes les poses de Mauvéine, seuls les boutons des animations existantes s'affichent. À remplacer par des exports 2x pour plus de netteté
+- [x] Animations branchées dans `poses` de `data/personnages.json` : Mauvéine (saut, attaque, mort), Rivales en 4 couleurs (marche, attaque, mort, sprites du jeu), Fiole (marche, attaque). Bouton « Dégât » renommé « Mort ». WebP sans perte, même cadre pour toutes les poses de Mauvéine, seuls les boutons des animations existantes s'affichent. Pas d'exports 2x prévus : on garde ces animations.
 - [ ] Export HTML5 du jeu dans `jeu/`
 - [ ] Photos du diorama et des objets dérivés
 - [x] Illustrations de la frise « Mauvéine passe à l'action » (SVG des graphistes, `assets/img/histoire/`)
-- [ ] Avatars de l'équipe
+- [x] Équipe : pas d'avatars, seulement le nom et la fonction (décision du 13 décembre)
 - [ ] Image de partage 1200 × 630 px
-- [ ] Confirmer la source de l'image « Crude mauveine acetate »
-- [ ] Faire valider par les game designers les textes inventés (fiches Rivales et Fiole, objets du salon)
-- [ ] Validation W3C (HTML et CSS)
+- [x] Source de l'image « Crude mauveine acetate » : pas nécessaire (décision du 13 décembre)
+- [x] Textes validés par les game designers
+- [x] Validation W3C (HTML et CSS) : aucune erreur le 13 décembre
 - [ ] Mise en ligne jeudi 10 (fusion `dev` → `main`)
 - [ ] QR code vendredi 11
 
