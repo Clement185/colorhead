@@ -9,7 +9,7 @@ gdjs.evtsExt__CameraShake__Create = {};
 gdjs.evtsExt__CameraShake__Create.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__CameraShake__Create.userFunc0x18bc2e8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__CameraShake__Create.userFunc0x18e0c90 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const name = eventsFunctionContext.getArgument("Name");
 
@@ -20,7 +20,7 @@ gdjs.evtsExt__CameraShake__Create.eventsList0 = function(runtimeScene, eventsFun
 {
 
 
-gdjs.evtsExt__CameraShake__Create.userFunc0x18bc2e8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__CameraShake__Create.userFunc0x18e0c90(runtimeScene, eventsFunctionContext);
 
 }
 

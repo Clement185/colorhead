@@ -311,6 +311,26 @@ if (isConditionTrue_0) {
 }
 
 
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("EtiquetteNom"), gdjs.IntroCode.GDEtiquetteNomObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TexteNom"), gdjs.IntroCode.GDTexteNomObjects1);
+{for(var i = 0, len = gdjs.IntroCode.GDEtiquetteNomObjects1.length ;i < len;++i) {
+    gdjs.IntroCode.GDEtiquetteNomObjects1[i].getBehavior("Resizable").setWidth(Math.max(340, (( gdjs.IntroCode.GDTexteNomObjects1.length === 0 ) ? 0 :gdjs.IntroCode.GDTexteNomObjects1[0].getWidth()) + 72));
+}
+}
+{for(var i = 0, len = gdjs.IntroCode.GDTexteNomObjects1.length ;i < len;++i) {
+    gdjs.IntroCode.GDTexteNomObjects1[i].setX((( gdjs.IntroCode.GDEtiquetteNomObjects1.length === 0 ) ? 0 :gdjs.IntroCode.GDEtiquetteNomObjects1[0].getPointX("")) + ((( gdjs.IntroCode.GDEtiquetteNomObjects1.length === 0 ) ? 0 :gdjs.IntroCode.GDEtiquetteNomObjects1[0].getWidth()) - (gdjs.IntroCode.GDTexteNomObjects1[i].getWidth())) / 2);
+}
+}
+}
+
+}
+
+
 };
 
 gdjs.IntroCode.func = function(runtimeScene) {

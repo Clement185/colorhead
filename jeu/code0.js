@@ -22,21 +22,9 @@ gdjs.TitleCode.eventsList0 = function(runtimeScene) {
 
 };gdjs.TitleCode.eventsList1 = function(runtimeScene) {
 
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "assets/musique_niveau_aurec3_redux.ogg", 100, true, 13.37, 1);
-}
-}
-
-}
-
-
 };gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects = Hashtable.newFrom({"BoutonStart": gdjs.TitleCode.GDBoutonStartObjects2, "BoutonCredits": gdjs.TitleCode.GDBoutonCreditsObjects2, "BoutonExit": gdjs.TitleCode.GDBoutonExitObjects2});
+gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects = Hashtable.newFrom({"BoutonStart": gdjs.TitleCode.GDBoutonStartObjects2, "BoutonCredits": gdjs.TitleCode.GDBoutonCreditsObjects2, "BoutonExit": gdjs.TitleCode.GDBoutonExitObjects2});
+gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects = Hashtable.newFrom({"BoutonStart": gdjs.TitleCode.GDBoutonStartObjects2, "BoutonCredits": gdjs.TitleCode.GDBoutonCreditsObjects2, "BoutonExit": gdjs.TitleCode.GDBoutonExitObjects2});
 gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects = Hashtable.newFrom({"BoutonStart": gdjs.TitleCode.GDBoutonStartObjects2, "BoutonCredits": gdjs.TitleCode.GDBoutonCreditsObjects2, "BoutonExit": gdjs.TitleCode.GDBoutonExitObjects2});
 gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects = Hashtable.newFrom({"BoutonStart": gdjs.TitleCode.GDBoutonStartObjects2, "BoutonCredits": gdjs.TitleCode.GDBoutonCreditsObjects2, "BoutonExit": gdjs.TitleCode.GDBoutonExitObjects2});
 gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects1ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects1ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects1Objects = Hashtable.newFrom({"BoutonStart": gdjs.TitleCode.GDBoutonStartObjects1, "BoutonCredits": gdjs.TitleCode.GDBoutonCreditsObjects1, "BoutonExit": gdjs.TitleCode.GDBoutonExitObjects1});
@@ -150,6 +138,57 @@ for(var i = 0, len = gdjs.TitleCode.GDBoutonExitObjects2.length ;i < len;++i) {
 
 {
 
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("BoutonCredits"), gdjs.TitleCode.GDBoutonCreditsObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonExit"), gdjs.TitleCode.GDBoutonExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonStart"), gdjs.TitleCode.GDBoutonStartObjects2);
+{for(var i = 0, len = gdjs.TitleCode.GDBoutonStartObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonStartObjects2[i].getBehavior("Animation").setAnimationName("Normal");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonCreditsObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonCreditsObjects2[i].getBehavior("Animation").setAnimationName("Normal");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonExitObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonExitObjects2[i].getBehavior("Animation").setAnimationName("Normal");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("BoutonCredits"), gdjs.TitleCode.GDBoutonCreditsObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonExit"), gdjs.TitleCode.GDBoutonExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonStart"), gdjs.TitleCode.GDBoutonStartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects, runtimeScene, true, false, true);
+if (isConditionTrue_0) {
+/* Reuse gdjs.TitleCode.GDBoutonCreditsObjects2 */
+/* Reuse gdjs.TitleCode.GDBoutonExitObjects2 */
+/* Reuse gdjs.TitleCode.GDBoutonStartObjects2 */
+{for(var i = 0, len = gdjs.TitleCode.GDBoutonStartObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonStartObjects2[i].getBehavior("Animation").setAnimationName("Survol");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonCreditsObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonCreditsObjects2[i].getBehavior("Animation").setAnimationName("Survol");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonExitObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonExitObjects2[i].getBehavior("Animation").setAnimationName("Survol");
+}
+}
+}
+
+}
+
+
+{
+
 gdjs.copyArray(runtimeScene.getObjects("BoutonCredits"), gdjs.TitleCode.GDBoutonCreditsObjects2);
 gdjs.copyArray(runtimeScene.getObjects("BoutonExit"), gdjs.TitleCode.GDBoutonExitObjects2);
 gdjs.copyArray(runtimeScene.getObjects("BoutonStart"), gdjs.TitleCode.GDBoutonStartObjects2);
@@ -159,7 +198,90 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23084812);
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.TitleCode.GDBoutonCreditsObjects2 */
+/* Reuse gdjs.TitleCode.GDBoutonExitObjects2 */
+/* Reuse gdjs.TitleCode.GDBoutonStartObjects2 */
+{for(var i = 0, len = gdjs.TitleCode.GDBoutonStartObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonStartObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonCreditsObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonCreditsObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonExitObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonExitObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("BoutonCredits"), gdjs.TitleCode.GDBoutonCreditsObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonExit"), gdjs.TitleCode.GDBoutonExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonStart"), gdjs.TitleCode.GDBoutonStartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.TitleCode.GDBoutonStartObjects2.length;i<l;++i) {
+    if ( gdjs.TitleCode.GDBoutonStartObjects2[i].getVariableString(gdjs.TitleCode.GDBoutonStartObjects2[i].getVariables().get("Action")) == gdjs.evtTools.variable.getVariableString(runtimeScene.getScene().getVariables().getFromIndex(0)) ) {
+        isConditionTrue_0 = true;
+        gdjs.TitleCode.GDBoutonStartObjects2[k] = gdjs.TitleCode.GDBoutonStartObjects2[i];
+        ++k;
+    }
+}
+gdjs.TitleCode.GDBoutonStartObjects2.length = k;
+for (var i = 0, k = 0, l = gdjs.TitleCode.GDBoutonCreditsObjects2.length;i<l;++i) {
+    if ( gdjs.TitleCode.GDBoutonCreditsObjects2[i].getVariableString(gdjs.TitleCode.GDBoutonCreditsObjects2[i].getVariables().get("Action")) == gdjs.evtTools.variable.getVariableString(runtimeScene.getScene().getVariables().getFromIndex(0)) ) {
+        isConditionTrue_0 = true;
+        gdjs.TitleCode.GDBoutonCreditsObjects2[k] = gdjs.TitleCode.GDBoutonCreditsObjects2[i];
+        ++k;
+    }
+}
+gdjs.TitleCode.GDBoutonCreditsObjects2.length = k;
+for (var i = 0, k = 0, l = gdjs.TitleCode.GDBoutonExitObjects2.length;i<l;++i) {
+    if ( gdjs.TitleCode.GDBoutonExitObjects2[i].getVariableString(gdjs.TitleCode.GDBoutonExitObjects2[i].getVariables().get("Action")) == gdjs.evtTools.variable.getVariableString(runtimeScene.getScene().getVariables().getFromIndex(0)) ) {
+        isConditionTrue_0 = true;
+        gdjs.TitleCode.GDBoutonExitObjects2[k] = gdjs.TitleCode.GDBoutonExitObjects2[i];
+        ++k;
+    }
+}
+gdjs.TitleCode.GDBoutonExitObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.TitleCode.GDBoutonCreditsObjects2 */
+/* Reuse gdjs.TitleCode.GDBoutonExitObjects2 */
+/* Reuse gdjs.TitleCode.GDBoutonStartObjects2 */
+{for(var i = 0, len = gdjs.TitleCode.GDBoutonStartObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonStartObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonCreditsObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonCreditsObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.TitleCode.GDBoutonExitObjects2.length ;i < len;++i) {
+    gdjs.TitleCode.GDBoutonExitObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("BoutonCredits"), gdjs.TitleCode.GDBoutonCreditsObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonExit"), gdjs.TitleCode.GDBoutonExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("BoutonStart"), gdjs.TitleCode.GDBoutonStartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects, runtimeScene, true, false, true);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23219444);
 }
 }
 if (isConditionTrue_0) {
@@ -241,7 +363,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23091940);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23226236);
 }
 }
 }
@@ -413,7 +535,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23087860);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23222708);
 }
 }
 }
@@ -469,7 +591,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23095148);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23229452);
 }
 }
 }
@@ -510,7 +632,7 @@ for (var i = 0, k = 0, l = gdjs.TitleCode.GDFadeObjectObjects1.length;i<l;++i) {
 gdjs.TitleCode.GDFadeObjectObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23096060);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23230508);
 }
 }
 }

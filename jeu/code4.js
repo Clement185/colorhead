@@ -15,6 +15,8 @@ gdjs.WinScreenCode.GDWinExitObjects3= [];
 gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects = Hashtable.newFrom({"WinRestart": gdjs.WinScreenCode.GDWinRestartObjects2, "WinExit": gdjs.WinScreenCode.GDWinExitObjects2});
 gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects = Hashtable.newFrom({"WinRestart": gdjs.WinScreenCode.GDWinRestartObjects2, "WinExit": gdjs.WinScreenCode.GDWinExitObjects2});
 gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects = Hashtable.newFrom({"WinRestart": gdjs.WinScreenCode.GDWinRestartObjects2, "WinExit": gdjs.WinScreenCode.GDWinExitObjects2});
+gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects = Hashtable.newFrom({"WinRestart": gdjs.WinScreenCode.GDWinRestartObjects2, "WinExit": gdjs.WinScreenCode.GDWinExitObjects2});
+gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects = Hashtable.newFrom({"WinRestart": gdjs.WinScreenCode.GDWinRestartObjects2, "WinExit": gdjs.WinScreenCode.GDWinExitObjects2});
 gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects1ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects1Objects = Hashtable.newFrom({"WinRestart": gdjs.WinScreenCode.GDWinRestartObjects1, "WinExit": gdjs.WinScreenCode.GDWinExitObjects1});
 gdjs.WinScreenCode.eventsList0 = function(runtimeScene) {
 
@@ -108,6 +110,48 @@ for(var i = 0, len = gdjs.WinScreenCode.GDWinExitObjects2.length ;i < len;++i) {
 
 {
 
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("WinExit"), gdjs.WinScreenCode.GDWinExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("WinRestart"), gdjs.WinScreenCode.GDWinRestartObjects2);
+{for(var i = 0, len = gdjs.WinScreenCode.GDWinRestartObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinRestartObjects2[i].getBehavior("Animation").setAnimationName("Normal");
+}
+for(var i = 0, len = gdjs.WinScreenCode.GDWinExitObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinExitObjects2[i].getBehavior("Animation").setAnimationName("Normal");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("WinExit"), gdjs.WinScreenCode.GDWinExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("WinRestart"), gdjs.WinScreenCode.GDWinRestartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects, runtimeScene, true, false, true);
+if (isConditionTrue_0) {
+/* Reuse gdjs.WinScreenCode.GDWinExitObjects2 */
+/* Reuse gdjs.WinScreenCode.GDWinRestartObjects2 */
+{for(var i = 0, len = gdjs.WinScreenCode.GDWinRestartObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinRestartObjects2[i].getBehavior("Animation").setAnimationName("Survol");
+}
+for(var i = 0, len = gdjs.WinScreenCode.GDWinExitObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinExitObjects2[i].getBehavior("Animation").setAnimationName("Survol");
+}
+}
+}
+
+}
+
+
+{
+
 gdjs.copyArray(runtimeScene.getObjects("WinExit"), gdjs.WinScreenCode.GDWinExitObjects2);
 gdjs.copyArray(runtimeScene.getObjects("WinRestart"), gdjs.WinScreenCode.GDWinRestartObjects2);
 
@@ -116,7 +160,72 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24366924);
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.WinScreenCode.GDWinExitObjects2 */
+/* Reuse gdjs.WinScreenCode.GDWinRestartObjects2 */
+{for(var i = 0, len = gdjs.WinScreenCode.GDWinRestartObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinRestartObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.WinScreenCode.GDWinExitObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinExitObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("WinExit"), gdjs.WinScreenCode.GDWinExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("WinRestart"), gdjs.WinScreenCode.GDWinRestartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.WinScreenCode.GDWinRestartObjects2.length;i<l;++i) {
+    if ( gdjs.WinScreenCode.GDWinRestartObjects2[i].getVariableString(gdjs.WinScreenCode.GDWinRestartObjects2[i].getVariables().get("Action")) == gdjs.evtTools.variable.getVariableString(runtimeScene.getScene().getVariables().getFromIndex(0)) ) {
+        isConditionTrue_0 = true;
+        gdjs.WinScreenCode.GDWinRestartObjects2[k] = gdjs.WinScreenCode.GDWinRestartObjects2[i];
+        ++k;
+    }
+}
+gdjs.WinScreenCode.GDWinRestartObjects2.length = k;
+for (var i = 0, k = 0, l = gdjs.WinScreenCode.GDWinExitObjects2.length;i<l;++i) {
+    if ( gdjs.WinScreenCode.GDWinExitObjects2[i].getVariableString(gdjs.WinScreenCode.GDWinExitObjects2[i].getVariables().get("Action")) == gdjs.evtTools.variable.getVariableString(runtimeScene.getScene().getVariables().getFromIndex(0)) ) {
+        isConditionTrue_0 = true;
+        gdjs.WinScreenCode.GDWinExitObjects2[k] = gdjs.WinScreenCode.GDWinExitObjects2[i];
+        ++k;
+    }
+}
+gdjs.WinScreenCode.GDWinExitObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.WinScreenCode.GDWinExitObjects2 */
+/* Reuse gdjs.WinScreenCode.GDWinRestartObjects2 */
+{for(var i = 0, len = gdjs.WinScreenCode.GDWinRestartObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinRestartObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.WinScreenCode.GDWinExitObjects2.length ;i < len;++i) {
+    gdjs.WinScreenCode.GDWinExitObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("WinExit"), gdjs.WinScreenCode.GDWinExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("WinRestart"), gdjs.WinScreenCode.GDWinRestartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects, runtimeScene, true, false, true);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24509284);
 }
 }
 if (isConditionTrue_0) {
@@ -231,7 +340,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24380804);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24523396);
 }
 }
 }
@@ -262,7 +371,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24382404);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24524996);
 }
 }
 }
@@ -348,7 +457,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "MusiqueMenu") >= 1.45;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24362084);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24500916);
 }
 }
 if (isConditionTrue_0) {
@@ -394,7 +503,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24370812);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24513396);
 }
 }
 }
@@ -425,7 +534,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24371372);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24513980);
 }
 }
 }
@@ -453,7 +562,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24374452);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24517044);
 }
 }
 if (isConditionTrue_0) {
@@ -526,7 +635,7 @@ for (var i = 0, k = 0, l = gdjs.WinScreenCode.GDDubrayWinObjects1.length;i<l;++i
 gdjs.WinScreenCode.GDDubrayWinObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24377140);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24519732);
 }
 }
 }

@@ -15,6 +15,8 @@ gdjs.LoseScreenCode.GDLoseExitObjects3= [];
 gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects = Hashtable.newFrom({"LoseRestart": gdjs.LoseScreenCode.GDLoseRestartObjects2, "LoseExit": gdjs.LoseScreenCode.GDLoseExitObjects2});
 gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects = Hashtable.newFrom({"LoseRestart": gdjs.LoseScreenCode.GDLoseRestartObjects2, "LoseExit": gdjs.LoseScreenCode.GDLoseExitObjects2});
 gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects = Hashtable.newFrom({"LoseRestart": gdjs.LoseScreenCode.GDLoseRestartObjects2, "LoseExit": gdjs.LoseScreenCode.GDLoseExitObjects2});
+gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects = Hashtable.newFrom({"LoseRestart": gdjs.LoseScreenCode.GDLoseRestartObjects2, "LoseExit": gdjs.LoseScreenCode.GDLoseExitObjects2});
+gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects = Hashtable.newFrom({"LoseRestart": gdjs.LoseScreenCode.GDLoseRestartObjects2, "LoseExit": gdjs.LoseScreenCode.GDLoseExitObjects2});
 gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects1ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects1Objects = Hashtable.newFrom({"LoseRestart": gdjs.LoseScreenCode.GDLoseRestartObjects1, "LoseExit": gdjs.LoseScreenCode.GDLoseExitObjects1});
 gdjs.LoseScreenCode.eventsList0 = function(runtimeScene) {
 
@@ -108,6 +110,48 @@ for(var i = 0, len = gdjs.LoseScreenCode.GDLoseExitObjects2.length ;i < len;++i)
 
 {
 
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("LoseExit"), gdjs.LoseScreenCode.GDLoseExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("LoseRestart"), gdjs.LoseScreenCode.GDLoseRestartObjects2);
+{for(var i = 0, len = gdjs.LoseScreenCode.GDLoseRestartObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseRestartObjects2[i].getBehavior("Animation").setAnimationName("Normal");
+}
+for(var i = 0, len = gdjs.LoseScreenCode.GDLoseExitObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseExitObjects2[i].getBehavior("Animation").setAnimationName("Normal");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("LoseExit"), gdjs.LoseScreenCode.GDLoseExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("LoseRestart"), gdjs.LoseScreenCode.GDLoseRestartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects, runtimeScene, true, false, true);
+if (isConditionTrue_0) {
+/* Reuse gdjs.LoseScreenCode.GDLoseExitObjects2 */
+/* Reuse gdjs.LoseScreenCode.GDLoseRestartObjects2 */
+{for(var i = 0, len = gdjs.LoseScreenCode.GDLoseRestartObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseRestartObjects2[i].getBehavior("Animation").setAnimationName("Survol");
+}
+for(var i = 0, len = gdjs.LoseScreenCode.GDLoseExitObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseExitObjects2[i].getBehavior("Animation").setAnimationName("Survol");
+}
+}
+}
+
+}
+
+
+{
+
 gdjs.copyArray(runtimeScene.getObjects("LoseExit"), gdjs.LoseScreenCode.GDLoseExitObjects2);
 gdjs.copyArray(runtimeScene.getObjects("LoseRestart"), gdjs.LoseScreenCode.GDLoseRestartObjects2);
 
@@ -116,7 +160,72 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24410972);
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.LoseScreenCode.GDLoseExitObjects2 */
+/* Reuse gdjs.LoseScreenCode.GDLoseRestartObjects2 */
+{for(var i = 0, len = gdjs.LoseScreenCode.GDLoseRestartObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseRestartObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.LoseScreenCode.GDLoseExitObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseExitObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("LoseExit"), gdjs.LoseScreenCode.GDLoseExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("LoseRestart"), gdjs.LoseScreenCode.GDLoseRestartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.LoseScreenCode.GDLoseRestartObjects2.length;i<l;++i) {
+    if ( gdjs.LoseScreenCode.GDLoseRestartObjects2[i].getVariableString(gdjs.LoseScreenCode.GDLoseRestartObjects2[i].getVariables().get("Action")) == gdjs.evtTools.variable.getVariableString(runtimeScene.getScene().getVariables().getFromIndex(0)) ) {
+        isConditionTrue_0 = true;
+        gdjs.LoseScreenCode.GDLoseRestartObjects2[k] = gdjs.LoseScreenCode.GDLoseRestartObjects2[i];
+        ++k;
+    }
+}
+gdjs.LoseScreenCode.GDLoseRestartObjects2.length = k;
+for (var i = 0, k = 0, l = gdjs.LoseScreenCode.GDLoseExitObjects2.length;i<l;++i) {
+    if ( gdjs.LoseScreenCode.GDLoseExitObjects2[i].getVariableString(gdjs.LoseScreenCode.GDLoseExitObjects2[i].getVariables().get("Action")) == gdjs.evtTools.variable.getVariableString(runtimeScene.getScene().getVariables().getFromIndex(0)) ) {
+        isConditionTrue_0 = true;
+        gdjs.LoseScreenCode.GDLoseExitObjects2[k] = gdjs.LoseScreenCode.GDLoseExitObjects2[i];
+        ++k;
+    }
+}
+gdjs.LoseScreenCode.GDLoseExitObjects2.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.LoseScreenCode.GDLoseExitObjects2 */
+/* Reuse gdjs.LoseScreenCode.GDLoseRestartObjects2 */
+{for(var i = 0, len = gdjs.LoseScreenCode.GDLoseRestartObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseRestartObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+for(var i = 0, len = gdjs.LoseScreenCode.GDLoseExitObjects2.length ;i < len;++i) {
+    gdjs.LoseScreenCode.GDLoseExitObjects2[i].getBehavior("Animation").setAnimationName("Clic");
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("LoseExit"), gdjs.LoseScreenCode.GDLoseExitObjects2);
+gdjs.copyArray(runtimeScene.getObjects("LoseRestart"), gdjs.LoseScreenCode.GDLoseRestartObjects2);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.LoseScreenCode.mapOfGDgdjs_9546LoseScreenCode_9546GDLoseRestartObjects2ObjectsGDgdjs_9546LoseScreenCode_9546GDLoseExitObjects2Objects, runtimeScene, true, false, true);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24558372);
 }
 }
 if (isConditionTrue_0) {
@@ -231,7 +340,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24424652);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24572396);
 }
 }
 }
@@ -262,7 +371,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24426804);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24574548);
 }
 }
 }
@@ -352,7 +461,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "MusiqueMenu") >= 4.3;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24405764);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24549500);
 }
 }
 if (isConditionTrue_0) {
@@ -398,7 +507,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24414908);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24562324);
 }
 }
 }
@@ -429,7 +538,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24416620);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24563484);
 }
 }
 }
@@ -457,7 +566,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24418052);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24566036);
 }
 }
 if (isConditionTrue_0) {
@@ -530,7 +639,7 @@ for (var i = 0, k = 0, l = gdjs.LoseScreenCode.GDDubrayLoseObjects1.length;i<l;+
 gdjs.LoseScreenCode.GDDubrayLoseObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24420556);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24568724);
 }
 }
 }
