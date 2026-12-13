@@ -803,21 +803,6 @@ main > header ~ section > ul p {
   font-size: 0.9375rem;
 }
 
-figure > span {
-  position: absolute;
-  display: grid;
-  place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border: 2px solid var(--blanc);
-  border-radius: 50%;
-  background: var(--violet-900);
-  box-shadow: var(--ombre-petite);
-  color: var(--blanc);
-  font-weight: 700;
-  font-size: 0.875rem;
-}
-
 body > footer {
   display: grid;
   grid-template-columns: 1.3fr repeat(3, 1fr);
