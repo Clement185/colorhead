@@ -345,7 +345,7 @@ mark {
 }
 
 .accueil figure img {
-  width: min(100%, 30rem);
+  width: min(100%, 22rem);
   margin-inline: auto;
 }
 
@@ -383,7 +383,7 @@ mark {
 
 [data-scene] img {
   width: auto;
-  max-height: 18rem;
+  max-height: 14rem;
 }
 
 [data-selection] ul {
