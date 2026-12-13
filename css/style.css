@@ -1,6 +1,3 @@
-/* ColorHead : feuille de style */
-
-/* Polices (Google Fonts, SIL OFL) */
 @font-face {
   font-family: "Knewave";
   font-style: normal;
@@ -103,7 +100,6 @@ h3 {
   font-weight: 600;
 }
 
-/* Nom du perso (h2, taille h3) */
 h2[data-nom] {
   font-size: 1.375rem;
 }
@@ -142,8 +138,6 @@ section > ul > li,
   --titre: var(--violet-900);
   color: var(--texte);
 }
-
-/* Lien d'évitement */
 
 body > a:first-child {
   position: absolute;
@@ -202,8 +196,6 @@ body > header nav a:hover {
 body > header button {
   display: none;
 }
-
-/* Boutons */
 
 .bouton,
 .discret {
@@ -711,7 +703,6 @@ main > header ~ section > ol img {
   object-fit: cover;
 }
 
-/* Frise : illustrations SVG */
 main > header ~ section > ol img[src$=".svg"] {
   padding: 1rem;
   background: var(--violet-150);
@@ -748,7 +739,6 @@ section > figure,
   min-height: 28rem;
 }
 
-/* Croquis */
 main > header ~ section > figure:has(img) {
   min-height: 0;
   max-width: 36rem;

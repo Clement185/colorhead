@@ -1,5 +1,3 @@
-// Sélection de personnage (données dans data/personnages.json)
-
 const selection = document.querySelector("[data-selection]");
 const sansAnimation = window.matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -18,7 +16,6 @@ if (selection) {
   let personnageActuel = null;
   let couleurActuelle = null;
 
-  // Boutons des animations du perso uniquement
   function afficherEtats(personnage) {
     const poses = (couleurActuelle || personnage).poses;
     const disponibles = [...boutonsEtat].filter((bouton) => bouton.dataset.etat in poses);
@@ -31,7 +28,6 @@ if (selection) {
   function afficherVisuel(personnage) {
     const modele = couleurActuelle || personnage;
     const image = document.createElement("img");
-    // Rivales : une pose par couleur
     const poses = modele.poses || personnage.poses;
     const pose = sansAnimation.matches ? null : poses[scene.dataset.etat];
     image.src = pose || modele.image;
@@ -51,7 +47,6 @@ if (selection) {
     }
   }
 
-  // Pastilles de couleur des Rivales
   function afficherCouleurs(personnage) {
     const couleurs = personnage.couleurs || [];
     couleurActuelle = couleurs.find((couleur) => couleur.image === personnage.image) || couleurs[0] || null;
@@ -108,9 +103,7 @@ if (selection) {
       });
       choisir(personnages[0], listeChoix.querySelector("button"));
     })
-    .catch(() => {
-      // sans serveur : on garde la fiche du HTML
-    });
+    .catch(() => {});
 
   function choisirEtat(bouton) {
     scene.dataset.etat = bouton.dataset.etat;

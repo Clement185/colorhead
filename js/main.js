@@ -1,4 +1,3 @@
-// Menu mobile
 const entete = document.querySelector("body > header");
 const boutonMenu = document.querySelector("body > header button");
 
@@ -15,14 +14,13 @@ document.addEventListener("keydown", (evenement) => {
   }
 });
 
-// Pigmentation : fond gris -> violet et tube qui se remplit au scroll
 const teintes = [
-  [238, 238, 240], // gris 100
-  [233, 229, 242], // gris 150
-  [217, 204, 251], // violet 150
-  [187, 159, 255], // violet 300
-  [152, 103, 247], // violet 500
-  [88, 39, 154], // violet 900
+  [238, 238, 240],
+  [233, 229, 242],
+  [217, 204, 251],
+  [187, 159, 255],
+  [152, 103, 247],
+  [88, 39, 154],
 ];
 const encre = [20, 17, 35];
 const blanc = [255, 255, 255];
@@ -38,7 +36,6 @@ function melanger(progression) {
   return a.map((canal, i) => Math.round(canal + (b[i] - canal) * t));
 }
 
-// Contraste (WCAG)
 function luminance(couleur) {
   const [r, g, b] = couleur.map((canal) => {
     const c = canal / 255;
@@ -52,7 +49,6 @@ function contraste(a, b) {
   return (claire + 0.05) / (sombre + 0.05);
 }
 
-// Texte en blanc si le fond est trop foncé
 function couleursTexte(fond) {
   const texte = contraste(fond, encre) >= contraste(fond, blanc) ? encre : blanc;
   const titre = contraste(fond, violetTitre) >= 3 ? violetTitre : texte;
@@ -87,7 +83,6 @@ addEventListener("scroll", () => {
 addEventListener("resize", pigmenter);
 pigmenter();
 
-// Mobile : copier le lien
 const boutonCopier = document.querySelector("[data-copier-lien]");
 
 boutonCopier?.addEventListener("click", async () => {
@@ -99,7 +94,6 @@ boutonCopier?.addEventListener("click", async () => {
   }
 });
 
-// Accueil : image fixe d'abord, animation après le chargement
 const imageAnimee = document.querySelector("img[data-anime]");
 
 if (imageAnimee && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
