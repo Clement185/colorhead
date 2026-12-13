@@ -2,11 +2,11 @@
   <defs>
     <style>
       .cls-1 { fill: #bbbcb7; }
-      .cls-2 { clip-path: url(#clippath-1); }
+      .cls-2 { clip-path: url(#clippath); }
       .cls-3 { clip-path: url(#clippath); }
       .cls-3, .cls-4, .cls-5 { fill: #ccc; }
       .cls-6 { fill: #878787; }
-      .cls-7 { clip-path: url(#clippath-3); }
+      .cls-7 { clip-path: url(#clippath-2); }
       .cls-4 { clip-path: url(#clippath-2); }
       .cls-8 { fill: #afafae; }
     </style>
