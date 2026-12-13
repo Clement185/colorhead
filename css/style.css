@@ -985,3 +985,58 @@ body > footer p {
     transition: none !important;
   }
 }
+
+model-viewer {
+  display: block;
+  width: 100%;
+  height: 32rem;
+  margin-top: 2rem;
+  border: 2px solid var(--contour);
+  border-radius: var(--rayon);
+  background: var(--violet-150);
+  box-shadow: var(--ombre);
+}
+
+model-viewer > div {
+  position: relative;
+}
+
+model-viewer button {
+  padding: 0.35rem 0.8rem;
+  border: 2px solid var(--blanc);
+  border-radius: 999px;
+  background: var(--violet-900);
+  box-shadow: var(--ombre-petite);
+  color: var(--blanc);
+  font: 700 0.875rem var(--police-texte);
+  cursor: pointer;
+}
+
+model-viewer button[aria-expanded="true"] {
+  border-color: var(--violet-900);
+  background: var(--blanc);
+  color: var(--violet-900);
+}
+
+model-viewer p {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 50%;
+  width: max-content;
+  max-width: 14rem;
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border: 2px solid var(--contour);
+  border-radius: 12px;
+  background: var(--blanc);
+  box-shadow: var(--ombre-petite);
+  color: var(--encre);
+  font-size: 0.875rem;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 720px) {
+  model-viewer {
+    height: 22rem;
+  }
+}

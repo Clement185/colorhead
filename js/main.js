@@ -105,3 +105,15 @@ if (imageAnimee && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
     }).catch(() => {});
   });
 }
+
+for (const bouton of document.querySelectorAll("model-viewer button[aria-controls]")) {
+  bouton.addEventListener("click", () => {
+    const ouvert = bouton.getAttribute("aria-expanded") === "true";
+    for (const autre of document.querySelectorAll("model-viewer button[aria-controls]")) {
+      autre.setAttribute("aria-expanded", "false");
+      document.getElementById(autre.getAttribute("aria-controls")).hidden = true;
+    }
+    bouton.setAttribute("aria-expanded", String(!ouvert));
+    document.getElementById(bouton.getAttribute("aria-controls")).hidden = ouvert;
+  });
+}
