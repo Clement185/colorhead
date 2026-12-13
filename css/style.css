@@ -1040,3 +1040,8 @@ model-viewer p {
     height: 22rem;
   }
 }
+
+#boutique model-viewer {
+  height: 26rem;
+  margin-top: 0;
+}

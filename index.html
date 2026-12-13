@@ -39,6 +39,7 @@
   <link rel="preload" href="assets/fonts/knewave.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
   <script src="js/personnages.js" defer></script>
 </head>
 <body>
@@ -154,7 +155,21 @@
     <section id="boutique">
       <h2>Le jeu ColorHead, en vrai</h2>
       <div>
-        <figure><img src="assets/img/boutique/diorama.webp" alt="Le diorama peint : des couleurs rivales jaunes armées de ciseaux, d'un peigne et d'une barrette sur un socle blanc." width="1600" height="900" loading="lazy"></figure>
+        <model-viewer src="assets/3d/scenette.glb" alt="La scène du combat en 3D : Mauvéine, pinceau levé, face aux couleurs rivales jaunes. Faites-la tourner pour la voir sous tous les angles." camera-controls touch-action="pan-y" shadow-intensity="1" camera-orbit="0deg 72deg 90%" interaction-prompt="none">
+          <div slot="hotspot-mauveine" data-position="0 0.12 0.03" data-normal="0 0 1">
+            <button type="button" aria-expanded="false" aria-controls="bulle-mauveine">Mauvéine</button>
+            <p id="bulle-mauveine" hidden>L'héroïne de notre jeu.</p>
+          </div>
+          <div slot="hotspot-rivales" data-position="-0.06 0.05 0.05" data-normal="0 0 1">
+            <button type="button" aria-expanded="false" aria-controls="bulle-rivales">Les Rivales</button>
+            <p id="bulle-rivales" hidden>Les autres couleurs, qui veulent empêcher Mauvéine d'avancer.</p>
+          </div>
+          <div slot="hotspot-pinceau" data-position="-0.11 0.09 0" data-normal="0 0 1">
+            <button type="button" aria-expanded="false" aria-controls="bulle-pinceau">Le pinceau</button>
+            <p id="bulle-pinceau" hidden>L'arme de Mauvéine.</p>
+          </div>
+        </model-viewer>
+
         <div>
           <p><mark>Bientôt disponible</mark></p>
           <ul>
