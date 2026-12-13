@@ -383,7 +383,7 @@ mark {
 
 [data-scene] img {
   width: auto;
-  max-height: 14rem;
+  max-height: 16rem;
 }
 
 [data-selection] ul {
