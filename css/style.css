@@ -602,6 +602,7 @@ main > .fin {
 
 .fin p:has(> .bouton, > .discret) {
   justify-content: center;
+  margin-inline: auto;
 }
 
 .fin h2 {
