@@ -38,7 +38,7 @@
       "couleurs": [
         {
           "nom": "Jaune",
-          "teinte": "#f0d800",
+          "teinte": "#ffe500",
           "image": "assets/img/persos/ennemis-01.webp",
           "alt": "Une couleur rivale jaune qui coule, sourcils froncés, ciseaux à la main.",
           "poses": {
@@ -49,7 +49,7 @@
         },
         {
           "nom": "Bleue",
-          "teinte": "#78a8d8",
+          "teinte": "#77bbed",
           "image": "assets/img/persos/ennemis-02.webp",
           "alt": "Une couleur rivale bleue qui coule, sourcils froncés, ciseaux à la main.",
           "poses": {
@@ -60,7 +60,7 @@
         },
         {
           "nom": "Verte",
-          "teinte": "#c0d848",
+          "teinte": "#cdea50",
           "image": "assets/img/persos/ennemis-03.webp",
           "alt": "Une couleur rivale verte qui coule, sourcils froncés, ciseaux à la main.",
           "poses": {
@@ -71,7 +71,7 @@
         },
         {
           "nom": "Rouge",
-          "teinte": "#f04848",
+          "teinte": "#f75454",
           "image": "assets/img/persos/ennemis-04.webp",
           "alt": "Une couleur rivale rouge qui coule, sourcils froncés, ciseaux à la main.",
           "poses": {
