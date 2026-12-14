@@ -15,7 +15,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24486404);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24632372);
 }
 }
 if (isConditionTrue_0) {
@@ -69,7 +69,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24485092);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24631060);
 }
 }
 if (isConditionTrue_0) {
