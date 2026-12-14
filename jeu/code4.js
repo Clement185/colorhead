@@ -225,7 +225,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.WinScreenCode.mapOfGDgdjs_9546WinScreenCode_9546GDWinRestartObjects2ObjectsGDgdjs_9546WinScreenCode_9546GDWinExitObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24655252);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24711276);
 }
 }
 if (isConditionTrue_0) {
@@ -340,7 +340,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24669364);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24725388);
 }
 }
 }
@@ -371,7 +371,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24670964);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24726988);
 }
 }
 }
@@ -457,7 +457,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSecondsOrNaN(runtimeScene, "MusiqueMenu") >= 1.45;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24646884);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24702908);
 }
 }
 if (isConditionTrue_0) {
@@ -503,7 +503,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24659364);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24715388);
 }
 }
 }
@@ -534,7 +534,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24659948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24715972);
 }
 }
 }
@@ -562,7 +562,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24663012);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24719036);
 }
 }
 if (isConditionTrue_0) {
@@ -635,7 +635,7 @@ for (var i = 0, k = 0, l = gdjs.WinScreenCode.GDDubrayWinObjects1.length;i<l;++i
 gdjs.WinScreenCode.GDDubrayWinObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24665700);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24721724);
 }
 }
 }

@@ -281,7 +281,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.cursorOnObject(gdjs.TitleCode.mapOfGDgdjs_9546TitleCode_9546GDBoutonStartObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonCreditsObjects2ObjectsGDgdjs_9546TitleCode_9546GDBoutonExitObjects2Objects, runtimeScene, true, false, true);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23339148);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23386500);
 }
 }
 if (isConditionTrue_0) {
@@ -363,7 +363,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23345940);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23393292);
 }
 }
 }
@@ -535,7 +535,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23342412);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23389764);
 }
 }
 }
@@ -591,7 +591,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23349156);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23396508);
 }
 }
 }
@@ -632,7 +632,7 @@ for (var i = 0, k = 0, l = gdjs.TitleCode.GDFadeObjectObjects1.length;i<l;++i) {
 gdjs.TitleCode.GDFadeObjectObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23350212);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23397564);
 }
 }
 }

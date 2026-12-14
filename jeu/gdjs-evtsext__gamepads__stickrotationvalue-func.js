@@ -9,7 +9,7 @@ gdjs.evtsExt__Gamepads__StickRotationValue = {};
 gdjs.evtsExt__Gamepads__StickRotationValue.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__Gamepads__StickRotationValue.userFunc0x1582670 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__Gamepads__StickRotationValue.userFunc0x188dd60 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {Gamepad[]} */
 const gamepads = navigator.getGamepads ? navigator.getGamepads() : (navigator.webkitGetGamepads ? navigator.webkitGetGamepads() : []);
@@ -51,7 +51,7 @@ gdjs.evtsExt__Gamepads__StickRotationValue.eventsList0 = function(runtimeScene, 
 {
 
 
-gdjs.evtsExt__Gamepads__StickRotationValue.userFunc0x1582670(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__Gamepads__StickRotationValue.userFunc0x188dd60(runtimeScene, eventsFunctionContext);
 
 }
 
