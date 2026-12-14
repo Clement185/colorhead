@@ -497,6 +497,12 @@ mark {
   box-shadow: var(--ombre);
 }
 
+#jouer iframe:fullscreen {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
 #jouer aside {
   display: none;
 }

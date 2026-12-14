@@ -127,6 +127,15 @@ boutonJeu?.addEventListener("click", () => {
   cadreJeu.focus();
 });
 
+// Plein écran : lance le jeu s'il ne tourne pas encore, puis agrandit l'iframe (Échap pour sortir)
+const boutonPleinEcran = document.querySelector("[data-plein-ecran]");
+
+boutonPleinEcran?.addEventListener("click", () => {
+  if (!cadreJeu.getAttribute("src")) boutonJeu.click();
+  cadreJeu.requestFullscreen?.();
+  cadreJeu.focus();
+});
+
 const scene3d = document.querySelector("model-viewer");
 
 if (scene3d) {

@@ -203,6 +203,13 @@
 	<script src="data.js" crossorigin="anonymous"></script>
 
 
+    <script>
+      // Ajout site : la barre espace et les flèches servent au jeu, elles ne doivent pas faire défiler la page qui contient l'iframe.
+      // À garder si on remplace ce fichier par un nouvel export GDevelop.
+      window.addEventListener("keydown", (evenement) => {
+        if ([" ", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(evenement.key)) evenement.preventDefault();
+      });
+    </script>
 </head>
 <body>
 
